@@ -7,109 +7,4130 @@
       "name": "Hobo Azijn",
       "qty": 5,
       "type": "Zwerver Tafel",
-      "tags": ["Drank"],
+      "tags": [
+        "Lege Fles",
+        "Rotte Appel"
+      ],
       "mats": [
-        { "n": "Lege Fles", "q": 1 },
-        { "n": "Rotte Appel", "q": 3 }
+        {
+          "n": "Lege Fles",
+          "q": 1
+        },
+        {
+          "n": "Rotte Appel",
+          "q": 3
+        }
       ]
     },
     {
       "name": "Hobo Azijn",
       "qty": 5,
       "type": "Zwerver Tafel",
-      "tags": ["Drank"],
+      "tags": [
+        "Lege Fles",
+        "Rotte Perzik"
+      ],
       "mats": [
-        { "n": "Lege Fles", "q": 1 },
-        { "n": "Rotte Perzik", "q": 3 }
+        {
+          "n": "Lege Fles",
+          "q": 1
+        },
+        {
+          "n": "Rotte Perzik",
+          "q": 3
+        }
       ]
     },
     {
       "name": "Hobo Azijn",
       "qty": 5,
       "type": "Zwerver Tafel",
-      "tags": ["Drank"],
+      "tags": [
+        "Lege Fles",
+        "Rotte Peer"
+      ],
       "mats": [
-        { "n": "Lege Fles", "q": 1 },
-        { "n": "Rotte Peer", "q": 3 }
+        {
+          "n": "Lege Fles",
+          "q": 1
+        },
+        {
+          "n": "Rotte Peer",
+          "q": 3
+        }
       ]
     },
     {
       "name": "Trash-Juice Moonshine",
       "qty": 3,
       "type": "Zwerver Tafel",
-      "tags": ["Drank", "Sterk"],
+      "tags": [
+        "Lege Wijnfles",
+        "Hobo Azijn",
+        "Beschimmeld Brood",
+        "Rotte Appel"
+      ],
       "mats": [
-        { "n": "Lege Wijnfles", "q": 1 },
-        { "n": "Hobo Azijn", "q": 1 },
-        { "n": "Beschimmeld Brood", "q": 4 },
-        { "n": "Rotte Appel", "q": 5 }
+        {
+          "n": "Lege Wijnfles",
+          "q": 1
+        },
+        {
+          "n": "Hobo Azijn",
+          "q": 1
+        },
+        {
+          "n": "Beschimmeld Brood",
+          "q": 4
+        },
+        {
+          "n": "Rotte Appel",
+          "q": 5
+        }
       ]
     },
     {
       "name": "Trash-Juice Moonshine",
       "qty": 3,
       "type": "Zwerver Tafel",
-      "tags": ["Drank", "Sterk"],
+      "tags": [
+        "Lege Wijnfles",
+        "Hobo Azijn",
+        "Rotte Perzik",
+        "Rotte Peer"
+      ],
       "mats": [
-        { "n": "Lege Wijnfles", "q": 1 },
-        { "n": "Hobo Azijn", "q": 1 },
-        { "n": "Rotte Perzik", "q": 4 },
-        { "n": "Rotte Peer", "q": 2 }
+        {
+          "n": "Lege Wijnfles",
+          "q": 1
+        },
+        {
+          "n": "Hobo Azijn",
+          "q": 1
+        },
+        {
+          "n": "Rotte Perzik",
+          "q": 4
+        },
+        {
+          "n": "Rotte Peer",
+          "q": 5
+        }
       ]
     },
     {
       "name": "Hobo-Balls (Licht)",
       "qty": 20,
       "type": "Zwerver Tafel",
-      "tags": ["Voedsel"],
+      "tags": [
+        "Rotte Appel",
+        "Rotte Aardbeien",
+        "Rotte Banaan"
+      ],
       "mats": [
-        { "n": "Rotte Appel", "q": 1 },
-        { "n": "Rotte Aardbeien", "q": 1 },
-        { "n": "Rotte Banaan", "q": 2 }
+        {
+          "n": "Rotte Appel",
+          "q": 1
+        },
+        {
+          "n": "Rotte Aardbeien",
+          "q": 1
+        },
+        {
+          "n": "Rotte Banaan",
+          "q": 2
+        }
       ]
     },
     {
       "name": "Hobo-Balls (Licht)",
       "qty": 20,
       "type": "Zwerver Tafel",
-      "tags": ["Voedsel"],
+      "tags": [
+        "Oude Kaas",
+        "Open Blik Maïs",
+        "Beschimmeld Brood"
+      ],
       "mats": [
-        { "n": "Oude Kaas", "q": 1 },
-        { "n": "Open Blik Mais", "q": 1 },
-        { "n": "Beschimmeld Brood", "q": 2 }
+        {
+          "n": "Oude Kaas",
+          "q": 1
+        },
+        {
+          "n": "Open Blik Maïs",
+          "q": 1
+        },
+        {
+          "n": "Beschimmeld Brood",
+          "q": 2
+        }
       ]
     },
     {
       "name": "Hobo-Balls (Zoet)",
       "qty": 20,
       "type": "Zwerver Tafel",
-      "tags": ["Voedsel"],
+      "tags": [
+        "Rotte Aardbeien",
+        "Rotte Banaan",
+        "Rotte Perzik"
+      ],
       "mats": [
-        { "n": "Rotte Aardbeien", "q": 1 },
-        { "n": "Rotte Banaan", "q": 1 },
-        { "n": "Rotte Perzik", "q": 1 }
+        {
+          "n": "Rotte Aardbeien",
+          "q": 1
+        },
+        {
+          "n": "Rotte Banaan",
+          "q": 1
+        },
+        {
+          "n": "Rotte Perzik",
+          "q": 1
+        }
       ]
     },
     {
-      "name": "Kartonnen Slaaphut",
-      "qty": 1,
+      "name": "Hobo-Balls (Zoet)",
+      "qty": 30,
       "type": "Zwerver Tafel",
-      "tags": ["Bouw"],
+      "tags": [
+        "Oude Kaas",
+        "Beschimmeld Brood",
+        "Rotte Peer"
+      ],
       "mats": [
-        { "n": "Nat Karton", "q": 8 },
-        { "n": "Touw", "q": 2 },
-        { "n": "Plastic Zeil", "q": 1 }
+        {
+          "n": "Oude Kaas",
+          "q": 1
+        },
+        {
+          "n": "Beschimmeld Brood",
+          "q": 1
+        },
+        {
+          "n": "Rotte Peer",
+          "q": 3
+        }
       ]
     },
     {
-      "name": "Zwerverstok",
+      "name": "Hobo-Balls (Zwaar)",
+      "qty": 30,
+      "type": "Zwerver Tafel",
+      "tags": [
+        "Restje Sterke Drank",
+        "Rotte Banaan",
+        "Rotte Appel"
+      ],
+      "mats": [
+        {
+          "n": "Restje Sterke Drank",
+          "q": 2
+        },
+        {
+          "n": "Rotte Banaan",
+          "q": 2
+        },
+        {
+          "n": "Rotte Appel",
+          "q": 4
+        }
+      ]
+    },
+    {
+      "name": "Hobo-Balls (Zwaar)",
+      "qty": 30,
+      "type": "Zwerver Tafel",
+      "tags": [
+        "Rotte Peer",
+        "Oude Kaas",
+        "Beschimmeld Brood"
+      ],
+      "mats": [
+        {
+          "n": "Rotte Peer",
+          "q": 2
+        },
+        {
+          "n": "Oude Kaas",
+          "q": 2
+        },
+        {
+          "n": "Beschimmeld Brood",
+          "q": 4
+        }
+      ]
+    },
+    {
+      "name": "Oude Rugzak",
       "qty": 1,
       "type": "Zwerver Tafel",
-      "tags": ["Wapen"],
+      "tags": [
+        "Hammer",
+        "Oude Duct Tape",
+        "Rubber",
+        "Gescheurde Kleding"
+      ],
       "mats": [
-        { "n": "Houten Tak", "q": 2 },
-        { "n": "Touw", "q": 1 },
-        { "n": "Roestige Spijker", "q": 1 }
+        {
+          "n": "Hammer %",
+          "q": 10
+        },
+        {
+          "n": "Oude Duct Tape",
+          "q": 15
+        },
+        {
+          "n": "Rubber",
+          "q": 20
+        },
+        {
+          "n": "Gescheurde Kleding",
+          "q": 50
+        }
+      ]
+    },
+    {
+      "name": "Oude Tacklebox",
+      "qty": 1,
+      "type": "Zwerver Tafel",
+      "tags": [
+        "Hammer",
+        "Verroeste Spijkers",
+        "Metalen Blik",
+        "Oude Duct Tape",
+        "Rubber",
+        "Gebroken Rommel"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 10
+        },
+        {
+          "n": "Verroeste Spijkers",
+          "q": 4
+        },
+        {
+          "n": "Metalen Blik",
+          "q": 8
+        },
+        {
+          "n": "Oude Duct Tape",
+          "q": 15
+        },
+        {
+          "n": "Rubber",
+          "q": 15
+        },
+        {
+          "n": "Gebroken Rommel",
+          "q": 40
+        }
+      ]
+    },
+    {
+      "name": "Vis Emmer",
+      "qty": 1,
+      "type": "Zwerver Tafel",
+      "tags": [
+        "Hammer",
+        "Rubber",
+        "Oude Duct Tape",
+        "Metalen Blik",
+        "Gebroken Rommel"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 10
+        },
+        {
+          "n": "Rubber",
+          "q": 10
+        },
+        {
+          "n": "Oude Duct Tape",
+          "q": 15
+        },
+        {
+          "n": "Metalen Blik",
+          "q": 20
+        },
+        {
+          "n": "Gebroken Rommel",
+          "q": 25
+        }
+      ]
+    },
+    {
+      "name": "Vieze Bandage",
+      "qty": 1,
+      "type": "Zwerver Tafel",
+      "tags": [
+        "Restje Sterke Drank",
+        "Oude Duct Tape",
+        "Gescheurde Kleding"
+      ],
+      "mats": [
+        {
+          "n": "Restje Sterke Drank",
+          "q": 1
+        },
+        {
+          "n": "Oude Duct Tape",
+          "q": 1
+        },
+        {
+          "n": "Gescheurde Kleding",
+          "q": 3
+        }
+      ]
+    },
+    {
+      "name": "Zware Vieze Bandage",
+      "qty": 1,
+      "type": "Zwerver Tafel",
+      "tags": [
+        "Oude Duct Tape",
+        "Beschimmeld Brood",
+        "Restje Sterke Drank",
+        "Gescheurde Kleding"
+      ],
+      "mats": [
+        {
+          "n": "Oude Duct Tape",
+          "q": 1
+        },
+        {
+          "n": "Beschimmeld Brood",
+          "q": 2
+        },
+        {
+          "n": "Restje Sterke Drank",
+          "q": 2
+        },
+        {
+          "n": "Gescheurde Kleding",
+          "q": 3
+        }
+      ]
+    },
+    {
+      "name": "Aluminium poeder",
+      "qty": 3,
+      "type": "Zwerver Tafel",
+      "tags": [
+        "Hammer",
+        "Hobo Azijn",
+        "Roestige Schaar"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 0.5
+        },
+        {
+          "n": "Hobo Azijn",
+          "q": 1
+        },
+        {
+          "n": "Roestige Schaar",
+          "q": 2
+        }
+      ]
+    },
+    {
+      "name": "IJzer poeder",
+      "qty": 3,
+      "type": "Zwerver Tafel",
+      "tags": [
+        "Hammer",
+        "Hobo Azijn",
+        "Roestige Tang"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 0.5
+        },
+        {
+          "n": "Hobo Azijn",
+          "q": 1
+        },
+        {
+          "n": "Roestige Tang",
+          "q": 2
+        }
+      ]
+    },
+    {
+      "name": "Aluminium poeder",
+      "qty": 3,
+      "type": "Zwerver Tafel",
+      "tags": [
+        "Hammer",
+        "Hobo Azijn",
+        "Metalen Blik"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 0.5
+        },
+        {
+          "n": "Hobo Azijn",
+          "q": 1
+        },
+        {
+          "n": "Metalen Blik",
+          "q": 2
+        }
+      ]
+    },
+    {
+      "name": "IJzer poeder",
+      "qty": 3,
+      "type": "Zwerver Tafel",
+      "tags": [
+        "Hammer",
+        "Hobo Azijn",
+        "Oude Hagelpatroon"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 0.5
+        },
+        {
+          "n": "Hobo Azijn",
+          "q": 1
+        },
+        {
+          "n": "Oude Hagelpatroon",
+          "q": 2
+        }
+      ]
+    },
+    {
+      "name": "Tuinhandschoenen",
+      "qty": 1,
+      "type": "Zwerver Tafel",
+      "tags": [
+        "Gescheurde Kleding",
+        "Oude Duct Tape",
+        "Oude Paperclip"
+      ],
+      "mats": [
+        {
+          "n": "Gescheurde Kleding",
+          "q": 2
+        },
+        {
+          "n": "Oude Duct Tape",
+          "q": 2
+        },
+        {
+          "n": "Oude Paperclip",
+          "q": 3
+        }
+      ]
+    },
+    {
+      "name": "Fijne weegschaal",
+      "qty": 1,
+      "type": "Zwerver Tafel",
+      "tags": [
+        "Wrench",
+        "Blueprint",
+        "Gebroken Telefoon",
+        "Oude Duct Tape",
+        "Elektronisch afval",
+        "Flessendoppen",
+        "Oude Paperclip"
+      ],
+      "mats": [
+        {
+          "n": "Wrench",
+          "q": 5
+        },
+        {
+          "n": "Blueprint Weegschaal",
+          "q": 10
+        },
+        {
+          "n": "Gebroken Telefoon",
+          "q": 1
+        },
+        {
+          "n": "Oude Duct Tape",
+          "q": 3
+        },
+        {
+          "n": "Elektronisch afval",
+          "q": 3
+        },
+        {
+          "n": "Flessendoppen",
+          "q": 5
+        },
+        {
+          "n": "Oude Paperclip",
+          "q": 8
+        }
+      ]
+    },
+    {
+      "name": "Grinder",
+      "qty": 1,
+      "type": "Zwerver Tafel",
+      "tags": [
+        "Wrench",
+        "Roestige Schroevendraaier",
+        "Oude Duct Tape",
+        "WD-40",
+        "Metalen Blik",
+        "Verroeste Spijkers"
+      ],
+      "mats": [
+        {
+          "n": "Wrench",
+          "q": 5
+        },
+        {
+          "n": "Roestige Schroevendraaier",
+          "q": 1
+        },
+        {
+          "n": "Oude Duct Tape",
+          "q": 1
+        },
+        {
+          "n": "WD-40",
+          "q": 1
+        },
+        {
+          "n": "Metalen Blik",
+          "q": 2
+        },
+        {
+          "n": "Verroeste Spijkers",
+          "q": 4
+        }
+      ]
+    },
+    {
+      "name": "Geavanceerde lockpick",
+      "qty": 1,
+      "type": "Zwerver Tafel",
+      "tags": [
+        "Hammer",
+        "Roestige Schroevendraaier",
+        "Roestige Veer",
+        "Roestige Schaar",
+        "Oude Duct Tape"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 0.5
+        },
+        {
+          "n": "Roestige Schroevendraaier",
+          "q": 1
+        },
+        {
+          "n": "Roestige Veer",
+          "q": 2
+        },
+        {
+          "n": "Roestige Schaar",
+          "q": 2
+        },
+        {
+          "n": "Oude Duct Tape",
+          "q": 3
+        }
+      ]
+    },
+    {
+      "name": "Thermiet",
+      "qty": 1,
+      "type": "Zwerver Tafel",
+      "tags": [
+        "Hammer",
+        "Lege fles",
+        "Restje Sterke Drank",
+        "IJzer poeder",
+        "Aluminium poeder",
+        "Koperen Klomp",
+        "Oude Duct Tape"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 0.5
+        },
+        {
+          "n": "Lege fles",
+          "q": 1
+        },
+        {
+          "n": "Restje Sterke Drank",
+          "q": 2
+        },
+        {
+          "n": "IJzer poeder",
+          "q": 3
+        },
+        {
+          "n": "Aluminium poeder",
+          "q": 3
+        },
+        {
+          "n": "Koperen Klomp",
+          "q": 3
+        },
+        {
+          "n": "Oude Duct Tape",
+          "q": 5
+        }
+      ]
+    },
+    {
+      "name": "Body Armor",
+      "qty": 1,
+      "type": "Zwerver Tafel",
+      "tags": [
+        "Hammer",
+        "Rubber",
+        "Verpletterd Blikje",
+        "Gescheurde Kleding",
+        "Oude Duct Tape",
+        "Metalen Blik"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 0.5
+        },
+        {
+          "n": "Rubber",
+          "q": 5
+        },
+        {
+          "n": "Verpletterd Blikje",
+          "q": 8
+        },
+        {
+          "n": "Gescheurde Kleding",
+          "q": 8
+        },
+        {
+          "n": "Oude Duct Tape",
+          "q": 8
+        },
+        {
+          "n": "Metalen Blik",
+          "q": 10
+        }
+      ]
+    },
+    {
+      "name": "Armor Plate",
+      "qty": 1,
+      "type": "Zwerver Tafel",
+      "tags": [
+        "Hammer",
+        "Oude Duct Tape",
+        "Kogelhuls",
+        "Rubber",
+        "Metalen Blik",
+        "Koperen Klomp"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 0.5
+        },
+        {
+          "n": "Oude Duct Tape",
+          "q": 2
+        },
+        {
+          "n": "Kogelhuls",
+          "q": 2
+        },
+        {
+          "n": "Rubber",
+          "q": 2
+        },
+        {
+          "n": "Metalen Blik",
+          "q": 3
+        },
+        {
+          "n": "Koperen Klomp",
+          "q": 3
+        }
+      ]
+    },
+    {
+      "name": "SNS Frame",
+      "qty": 1,
+      "type": "Zwerver Tafel",
+      "tags": [
+        "Hammer",
+        "IJzeren Klomp",
+        "Oude Aansteker",
+        "Gebroken Rommel",
+        "Verpletterd Blikje",
+        "Oude Duct Tape",
+        "Metalen Blik",
+        "Geld"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 10
+        },
+        {
+          "n": "IJzeren Klomp",
+          "q": 4
+        },
+        {
+          "n": "Oude Aansteker",
+          "q": 5
+        },
+        {
+          "n": "Gebroken Rommel",
+          "q": 8
+        },
+        {
+          "n": "Verpletterd Blikje",
+          "q": 15
+        },
+        {
+          "n": "Oude Duct Tape",
+          "q": 15
+        },
+        {
+          "n": "Metalen Blik",
+          "q": 20
+        },
+        {
+          "n": "Geld",
+          "q": 250
+        }
+      ]
+    },
+    {
+      "name": "SNS Grip",
+      "qty": 1,
+      "type": "Zwerver Tafel",
+      "tags": [
+        "Hammer",
+        "Gebroken Rommel",
+        "Lege fles",
+        "Gescheurde Kleding",
+        "Oude Duct Tape",
+        "Geld"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 10
+        },
+        {
+          "n": "Gebroken Rommel",
+          "q": 4
+        },
+        {
+          "n": "Lege fles",
+          "q": 6
+        },
+        {
+          "n": "Gescheurde Kleding",
+          "q": 15
+        },
+        {
+          "n": "Oude Duct Tape",
+          "q": 20
+        },
+        {
+          "n": "Geld",
+          "q": 150
+        }
+      ]
+    },
+    {
+      "name": "SNS Trigger",
+      "qty": 1,
+      "type": "Zwerver Tafel",
+      "tags": [
+        "Hammer",
+        "Koperen Klomp",
+        "Roestige Veer",
+        "Verroeste Spijkers",
+        "Gebroken Rommel",
+        "Geld"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 10
+        },
+        {
+          "n": "Koperen Klomp",
+          "q": 3
+        },
+        {
+          "n": "Roestige Veer",
+          "q": 10
+        },
+        {
+          "n": "Verroeste Spijkers",
+          "q": 10
+        },
+        {
+          "n": "Gebroken Rommel",
+          "q": 12
+        },
+        {
+          "n": "Geld",
+          "q": 150
+        }
+      ]
+    },
+    {
+      "name": "P890 Frame",
+      "qty": 1,
+      "type": "Zwerver Tafel",
+      "tags": [
+        "Hammer",
+        "Gebroken handboeien",
+        "Aluminium poeder",
+        "IJzeren Klomp",
+        "Metalen Blik",
+        "Oude Duct Tape",
+        "Geld"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 10
+        },
+        {
+          "n": "Gebroken handboeien",
+          "q": 3
+        },
+        {
+          "n": "Aluminium poeder",
+          "q": 5
+        },
+        {
+          "n": "IJzeren Klomp",
+          "q": 10
+        },
+        {
+          "n": "Metalen Blik",
+          "q": 15
+        },
+        {
+          "n": "Oude Duct Tape",
+          "q": 35
+        },
+        {
+          "n": "Geld",
+          "q": 350
+        }
+      ]
+    },
+    {
+      "name": "P890 Slide",
+      "qty": 1,
+      "type": "Zwerver Tafel",
+      "tags": [
+        "Hammer",
+        "Platina Klomp",
+        "IJzer poeder",
+        "WD-40",
+        "Metalen Blik",
+        "Koperen Klomp",
+        "Gebroken Rommel",
+        "Geld"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 10
+        },
+        {
+          "n": "Platina Klomp",
+          "q": 4
+        },
+        {
+          "n": "IJzer poeder",
+          "q": 5
+        },
+        {
+          "n": "WD-40",
+          "q": 5
+        },
+        {
+          "n": "Metalen Blik",
+          "q": 10
+        },
+        {
+          "n": "Koperen Klomp",
+          "q": 10
+        },
+        {
+          "n": "Gebroken Rommel",
+          "q": 12
+        },
+        {
+          "n": "Geld",
+          "q": 250
+        }
+      ]
+    },
+    {
+      "name": "P890 Grip",
+      "qty": 1,
+      "type": "Zwerver Tafel",
+      "tags": [
+        "Hammer",
+        "Versleten autoband",
+        "Gebroken Rommel",
+        "Elektronisch afval",
+        "Gescheurde Kleding",
+        "Oude Duct Tape",
+        "Geld"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 10
+        },
+        {
+          "n": "Versleten autoband",
+          "q": 2
+        },
+        {
+          "n": "Gebroken Rommel",
+          "q": 5
+        },
+        {
+          "n": "Elektronisch afval",
+          "q": 10
+        },
+        {
+          "n": "Gescheurde Kleding",
+          "q": 15
+        },
+        {
+          "n": "Oude Duct Tape",
+          "q": 40
+        },
+        {
+          "n": "Geld",
+          "q": 250
+        }
+      ]
+    },
+    {
+      "name": "P890 Trigger",
+      "qty": 1,
+      "type": "Zwerver Tafel",
+      "tags": [
+        "Hammer",
+        "Gouden Klomp",
+        "Elektronisch afval",
+        "Gebroken Rommel",
+        "Oude Duct Tape",
+        "Roestige Veer",
+        "Geld"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 10
+        },
+        {
+          "n": "Gouden Klomp",
+          "q": 3
+        },
+        {
+          "n": "Elektronisch afval",
+          "q": 5
+        },
+        {
+          "n": "Gebroken Rommel",
+          "q": 10
+        },
+        {
+          "n": "Oude Duct Tape",
+          "q": 15
+        },
+        {
+          "n": "Roestige Veer",
+          "q": 15
+        },
+        {
+          "n": "Geld",
+          "q": 250
+        }
+      ]
+    },
+    {
+      "name": "Switchblade",
+      "qty": 1,
+      "type": "Zwerver Tafel",
+      "tags": [
+        "Hammer",
+        "Roestige Schaar",
+        "WD-40",
+        "Gescheurde Kleding",
+        "Oude Sleutels",
+        "Roestige Veer",
+        "Oude Duct Tape",
+        "Geld"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 10
+        },
+        {
+          "n": "Roestige Schaar",
+          "q": 2
+        },
+        {
+          "n": "WD-40",
+          "q": 2
+        },
+        {
+          "n": "Gescheurde Kleding",
+          "q": 3
+        },
+        {
+          "n": "Oude Sleutels",
+          "q": 4
+        },
+        {
+          "n": "Roestige Veer",
+          "q": 5
+        },
+        {
+          "n": "Oude Duct Tape",
+          "q": 6
+        },
+        {
+          "n": "Geld",
+          "q": 250
+        }
+      ]
+    },
+    {
+      "name": "Flashlight",
+      "qty": 1,
+      "type": "Zwerver Tafel",
+      "tags": [
+        "Hammer",
+        "Gebroken Telefoon",
+        "Gescheurde Kleding",
+        "Oude Duct Tape",
+        "Oude Paperclip",
+        "Gebroken Rommel",
+        "Elektronisch afval",
+        "Geld"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 10
+        },
+        {
+          "n": "Gebroken Telefoon",
+          "q": 1
+        },
+        {
+          "n": "Gescheurde Kleding",
+          "q": 2
+        },
+        {
+          "n": "Oude Duct Tape",
+          "q": 8
+        },
+        {
+          "n": "Oude Paperclip",
+          "q": 10
+        },
+        {
+          "n": "Gebroken Rommel",
+          "q": 10
+        },
+        {
+          "n": "Elektronisch afval",
+          "q": 12
+        },
+        {
+          "n": "Geld",
+          "q": 250
+        }
+      ]
+    },
+    {
+      "name": "Aluminium",
+      "qty": 1,
+      "type": "Werkbank",
+      "tags": [
+        "Hammer",
+        "Leeg blikje"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 0.5
+        },
+        {
+          "n": "Leeg blikje",
+          "q": 3
+        }
+      ]
+    },
+    {
+      "name": "Plastic",
+      "qty": 1,
+      "type": "Werkbank",
+      "tags": [
+        "Hammer",
+        "Lege fles"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 0.5
+        },
+        {
+          "n": "Lege fles",
+          "q": 3
+        }
+      ]
+    },
+    {
+      "name": "Plastic",
+      "qty": 1,
+      "type": "Werkbank",
+      "tags": [
+        "Hammer",
+        "Flessendoppen"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 0.5
+        },
+        {
+          "n": "Flessendoppen",
+          "q": 3
+        }
+      ]
+    },
+    {
+      "name": "Plastic",
+      "qty": 1,
+      "type": "Werkbank",
+      "tags": [
+        "Hammer",
+        "Zonnebril"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 0.5
+        },
+        {
+          "n": "Zonnebril",
+          "q": 3
+        }
+      ]
+    },
+    {
+      "name": "Glasplaat",
+      "qty": 1,
+      "type": "Werkbank",
+      "tags": [
+        "Hammer",
+        "Gebroken fles"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 0.5
+        },
+        {
+          "n": "Gebroken fles",
+          "q": 5
+        }
+      ]
+    },
+    {
+      "name": "Rubber",
+      "qty": 1,
+      "type": "Werkbank",
+      "tags": [
+        "Hammer",
+        "Versleten fietsband"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 0.5
+        },
+        {
+          "n": "Versleten fietsband",
+          "q": 3
+        }
+      ]
+    },
+    {
+      "name": "Rubber",
+      "qty": 1,
+      "type": "Werkbank",
+      "tags": [
+        "Hammer",
+        "Versleten autoband"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 0.5
+        },
+        {
+          "n": "Versleten autoband",
+          "q": 1
+        }
+      ]
+    },
+    {
+      "name": "Elektronische schroot",
+      "qty": 1,
+      "type": "Werkbank",
+      "tags": [
+        "Wrench",
+        "Gebroken Radio"
+      ],
+      "mats": [
+        {
+          "n": "Wrench",
+          "q": 0.5
+        },
+        {
+          "n": "Gebroken Radio",
+          "q": 3
+        }
+      ]
+    },
+    {
+      "name": "Elektronische schroot",
+      "qty": 1,
+      "type": "Werkbank",
+      "tags": [
+        "Wrench",
+        "Gebroken Telefoon"
+      ],
+      "mats": [
+        {
+          "n": "Wrench",
+          "q": 0.5
+        },
+        {
+          "n": "Gebroken Telefoon",
+          "q": 3
+        }
+      ]
+    },
+    {
+      "name": "Stof",
+      "qty": 1,
+      "type": "Werkbank",
+      "tags": [
+        "Hammer",
+        "Acetaat Vezels",
+        "Teddybeer"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 0.5
+        },
+        {
+          "n": "Acetaat Vezels",
+          "q": 3
+        },
+        {
+          "n": "Teddybeer",
+          "q": 3
+        }
+      ]
+    },
+    {
+      "name": "Leer",
+      "qty": 1,
+      "type": "Werkbank",
+      "tags": [
+        "Hammer",
+        "Lege Oude portemonee",
+        "Acetaat Vezels"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 0.5
+        },
+        {
+          "n": "Lege Oude portemonee",
+          "q": 3
+        },
+        {
+          "n": "Acetaat Vezels",
+          "q": 3
+        }
+      ]
+    },
+    {
+      "name": "Metaalschroot",
+      "qty": 1,
+      "type": "Werkbank",
+      "tags": [
+        "Hammer",
+        "Gebroken handboeien"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 0.5
+        },
+        {
+          "n": "Gebroken handboeien",
+          "q": 3
+        }
+      ]
+    },
+    {
+      "name": "Metaalschroot",
+      "qty": 1,
+      "type": "Werkbank",
+      "tags": [
+        "Hammer",
+        "WD-40",
+        "Verroeste Spijkers"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 0.5
+        },
+        {
+          "n": "WD-40",
+          "q": 1
+        },
+        {
+          "n": "Verroeste Spijkers",
+          "q": 3
+        }
+      ]
+    },
+    {
+      "name": "Metaalschroot",
+      "qty": 1,
+      "type": "Werkbank",
+      "tags": [
+        "Wrench",
+        "Oude Sleutels"
+      ],
+      "mats": [
+        {
+          "n": "Wrench",
+          "q": 0.5
+        },
+        {
+          "n": "Oude Sleutels",
+          "q": 3
+        }
+      ]
+    },
+    {
+      "name": "Houten planken",
+      "qty": 1,
+      "type": "Werkbank",
+      "tags": [
+        "Hammer",
+        "Gebroken Hamer"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 0.5
+        },
+        {
+          "n": "Gebroken Hamer",
+          "q": 3
+        }
+      ]
+    },
+    {
+      "name": "Houten planken",
+      "qty": 1,
+      "type": "Werkbank",
+      "tags": [
+        "Hammer",
+        "Boomschors"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 0.5
+        },
+        {
+          "n": "Boomschors",
+          "q": 25
+        }
+      ]
+    },
+    {
+      "name": "Houten planken",
+      "qty": 1,
+      "type": "Werkbank",
+      "tags": [
+        "Hammer",
+        "Houtblok"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 0.5
+        },
+        {
+          "n": "Houtblok",
+          "q": 4
+        }
+      ]
+    },
+    {
+      "name": "Houten planken",
+      "qty": 1,
+      "type": "Werkbank",
+      "tags": [
+        "Hammer",
+        "Dunne boomtak"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 0.5
+        },
+        {
+          "n": "Dunne boomtak",
+          "q": 3
+        }
+      ]
+    },
+    {
+      "name": "Houten planken",
+      "qty": 1,
+      "type": "Werkbank",
+      "tags": [
+        "Hammer",
+        "Medium boomtak"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 0.5
+        },
+        {
+          "n": "Medium boomtak",
+          "q": 1
+        }
+      ]
+    },
+    {
+      "name": "Houten planken",
+      "qty": 1,
+      "type": "Werkbank",
+      "tags": [
+        "Hammer",
+        "Dikke boomtak"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 0.5
+        },
+        {
+          "n": "Dikke boomtak",
+          "q": 2
+        }
+      ]
+    },
+    {
+      "name": "Houten planken",
+      "qty": 1,
+      "type": "Werkbank",
+      "tags": [
+        "Hammer",
+        "Boomstam"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 0.5
+        },
+        {
+          "n": "Boomstam",
+          "q": 2
+        }
+      ]
+    },
+    {
+      "name": "Papier",
+      "qty": 1,
+      "type": "Werkbank",
+      "tags": [
+        "Krant"
+      ],
+      "mats": [
+        {
+          "n": "Krant",
+          "q": 2
+        }
+      ]
+    },
+    {
+      "name": "Papier",
+      "qty": 1,
+      "type": "Werkbank",
+      "tags": [
+        "Reclame"
+      ],
+      "mats": [
+        {
+          "n": "Reclame",
+          "q": 2
+        }
+      ]
+    },
+    {
+      "name": "Papier",
+      "qty": 1,
+      "type": "Werkbank",
+      "tags": [
+        "Brief"
+      ],
+      "mats": [
+        {
+          "n": "Brief",
+          "q": 2
+        }
+      ]
+    },
+    {
+      "name": "Blanco Kaart",
+      "qty": 1,
+      "type": "Werkbank",
+      "tags": [
+        "Reclame"
+      ],
+      "mats": [
+        {
+          "n": "Reclame",
+          "q": 2
+        }
+      ]
+    },
+    {
+      "name": "Lamineer vellen",
+      "qty": 1,
+      "type": "Werkbank",
+      "tags": [
+        "Plastic"
+      ],
+      "mats": [
+        {
+          "n": "Plastic",
+          "q": 2
+        }
+      ]
+    },
+    {
+      "name": "Lockpick",
+      "qty": 3,
+      "type": "Craft",
+      "tags": [
+        "Hammer",
+        "Plastic",
+        "Metaalschroot"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 5
+        },
+        {
+          "n": "Plastic",
+          "q": 3
+        },
+        {
+          "n": "Metaalschroot",
+          "q": 10
+        }
+      ]
+    },
+    {
+      "name": "Geavanceerde lockpick",
+      "qty": 2,
+      "type": "Craft",
+      "tags": [
+        "Hammer",
+        "Blueprint",
+        "Schroevendraaierset",
+        "Rubber",
+        "Koper",
+        "Metaalschroot"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 5
+        },
+        {
+          "n": "Blueprint Advanced Lockpick",
+          "q": 10
+        },
+        {
+          "n": "Schroevendraaierset",
+          "q": 1
+        },
+        {
+          "n": "Rubber",
+          "q": 2
+        },
+        {
+          "n": "Koper",
+          "q": 3
+        },
+        {
+          "n": "Metaalschroot",
+          "q": 6
+        }
+      ]
+    },
+    {
+      "name": "Schroevendraaierset",
+      "qty": 2,
+      "type": "Craft",
+      "tags": [
+        "Hammer",
+        "Rubber",
+        "Plastic",
+        "Metaalschroot"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 5
+        },
+        {
+          "n": "Rubber",
+          "q": 5
+        },
+        {
+          "n": "Plastic",
+          "q": 6
+        },
+        {
+          "n": "Metaalschroot",
+          "q": 10
+        }
+      ]
+    },
+    {
+      "name": "Tang",
+      "qty": 1,
+      "type": "Craft",
+      "tags": [
+        "Hammer",
+        "Blueprint",
+        "Rubber",
+        "Plastic",
+        "Craft Parts",
+        "Metaalschroot"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 5
+        },
+        {
+          "n": "Blueprint Tang",
+          "q": 10
+        },
+        {
+          "n": "Rubber",
+          "q": 2
+        },
+        {
+          "n": "Plastic",
+          "q": 4
+        },
+        {
+          "n": "Craft Parts",
+          "q": 5
+        },
+        {
+          "n": "Metaalschroot",
+          "q": 6
+        }
+      ]
+    },
+    {
+      "name": "Vishengel",
+      "qty": 1,
+      "type": "Craft",
+      "tags": [
+        "Hammer",
+        "Blueprint",
+        "Houten planken",
+        "Molen",
+        "Stof",
+        "Rubber",
+        "Aluminium Folie",
+        "Acetaat Vezels"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 5
+        },
+        {
+          "n": "Blueprint Hengel",
+          "q": 10
+        },
+        {
+          "n": "Houten planken",
+          "q": 1
+        },
+        {
+          "n": "Molen",
+          "q": 1
+        },
+        {
+          "n": "Stof",
+          "q": 1
+        },
+        {
+          "n": "Rubber",
+          "q": 1
+        },
+        {
+          "n": "Aluminium Folie",
+          "q": 1
+        },
+        {
+          "n": "Acetaat Vezels",
+          "q": 10
+        }
+      ]
+    },
+    {
+      "name": "ZipTie",
+      "qty": 2,
+      "type": "Craft",
+      "tags": [
+        "Hammer",
+        "Blueprint",
+        "Plastic",
+        "Acetaat Vezels",
+        "Rubber"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 5
+        },
+        {
+          "n": "Blueprint Zip Ties",
+          "q": 10
+        },
+        {
+          "n": "Plastic",
+          "q": 6
+        },
+        {
+          "n": "Acetaat Vezels",
+          "q": 10
+        },
+        {
+          "n": "Rubber",
+          "q": 10
+        }
+      ]
+    },
+    {
+      "name": "Kniptang",
+      "qty": 1,
+      "type": "Craft",
+      "tags": [
+        "Blueprint",
+        "Hammer",
+        "Craft Parts",
+        "Aluminium",
+        "Metaalschroot",
+        "Rubber",
+        "Staal",
+        "Acetaat Vezels",
+        "Koper"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 10
+        },
+        {
+          "n": "Blueprint Kniptang",
+          "q": 10
+        },
+        {
+          "n": "Craft Parts",
+          "q": 5
+        },
+        {
+          "n": "Aluminium",
+          "q": 5
+        },
+        {
+          "n": "Metaalschroot",
+          "q": 6
+        },
+        {
+          "n": "Rubber",
+          "q": 6
+        },
+        {
+          "n": "Staal",
+          "q": 8
+        },
+        {
+          "n": "Acetaat Vezels",
+          "q": 10
+        },
+        {
+          "n": "Koper",
+          "q": 10
+        }
+      ]
+    },
+    {
+      "name": "Handboeien",
+      "qty": 1,
+      "type": "Craft",
+      "tags": [
+        "Hammer",
+        "Blueprint",
+        "Koper",
+        "IJzer",
+        "Staal",
+        "Aluminium",
+        "Metaalschroot"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 10
+        },
+        {
+          "n": "Blueprint Handboeien",
+          "q": 20
+        },
+        {
+          "n": "Koper",
+          "q": 8
+        },
+        {
+          "n": "IJzer",
+          "q": 10
+        },
+        {
+          "n": "Staal",
+          "q": 10
+        },
+        {
+          "n": "Aluminium",
+          "q": 15
+        },
+        {
+          "n": "Metaalschroot",
+          "q": 15
+        }
+      ]
+    },
+    {
+      "name": "Betonschaar",
+      "qty": 1,
+      "type": "Craft",
+      "tags": [
+        "Hammer",
+        "Blueprint",
+        "Koper",
+        "Craft Parts",
+        "IJzer",
+        "Aluminium",
+        "Metaalschroot",
+        "Rubber",
+        "Staal"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 10
+        },
+        {
+          "n": "Blueprint Betonschaar",
+          "q": 20
+        },
+        {
+          "n": "Koper",
+          "q": 4
+        },
+        {
+          "n": "Craft Parts",
+          "q": 5
+        },
+        {
+          "n": "IJzer",
+          "q": 5
+        },
+        {
+          "n": "Aluminium",
+          "q": 8
+        },
+        {
+          "n": "Metaalschroot",
+          "q": 10
+        },
+        {
+          "n": "Rubber",
+          "q": 10
+        },
+        {
+          "n": "Staal",
+          "q": 15
+        }
+      ]
+    },
+    {
+      "name": "Elektrische zaag",
+      "qty": 1,
+      "type": "Craft",
+      "tags": [
+        "Hammer",
+        "Rubber",
+        "Koper",
+        "Aluminium",
+        "IJzer",
+        "Craft Parts",
+        "Metaalschroot",
+        "Staal"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 10
+        },
+        {
+          "n": "Rubber",
+          "q": 4
+        },
+        {
+          "n": "Koper",
+          "q": 4
+        },
+        {
+          "n": "Aluminium",
+          "q": 5
+        },
+        {
+          "n": "IJzer",
+          "q": 5
+        },
+        {
+          "n": "Craft Parts",
+          "q": 5
+        },
+        {
+          "n": "Metaalschroot",
+          "q": 8
+        },
+        {
+          "n": "Staal",
+          "q": 10
+        }
+      ]
+    },
+    {
+      "name": "Electronic Kit",
+      "qty": 2,
+      "type": "Craft",
+      "tags": [
+        "Wrench",
+        "Blueprint",
+        "Aluminium",
+        "Elektronische schroot",
+        "Rubber",
+        "Craft Parts",
+        "Plastic",
+        "Metaalschroot",
+        "Koper"
+      ],
+      "mats": [
+        {
+          "n": "Wrench",
+          "q": 5
+        },
+        {
+          "n": "Blueprint Electronic Kit",
+          "q": 10
+        },
+        {
+          "n": "Aluminium",
+          "q": 2
+        },
+        {
+          "n": "Elektronische schroot",
+          "q": 5
+        },
+        {
+          "n": "Rubber",
+          "q": 5
+        },
+        {
+          "n": "Craft Parts",
+          "q": 5
+        },
+        {
+          "n": "Plastic",
+          "q": 8
+        },
+        {
+          "n": "Metaalschroot",
+          "q": 10
+        },
+        {
+          "n": "Koper",
+          "q": 20
+        }
+      ]
+    },
+    {
+      "name": "Circuit Tester",
+      "qty": 1,
+      "type": "Craft",
+      "tags": [
+        "Wrench",
+        "Blueprint",
+        "Aluminium",
+        "Plastic",
+        "Elektronische schroot",
+        "Rubber",
+        "Craft Parts",
+        "Metaalschroot",
+        "Koper"
+      ],
+      "mats": [
+        {
+          "n": "Wrench",
+          "q": 5
+        },
+        {
+          "n": "Blueprint Circuit Tester",
+          "q": 10
+        },
+        {
+          "n": "Aluminium",
+          "q": 3
+        },
+        {
+          "n": "Plastic",
+          "q": 5
+        },
+        {
+          "n": "Elektronische schroot",
+          "q": 5
+        },
+        {
+          "n": "Rubber",
+          "q": 5
+        },
+        {
+          "n": "Craft Parts",
+          "q": 5
+        },
+        {
+          "n": "Metaalschroot",
+          "q": 6
+        },
+        {
+          "n": "Koper",
+          "q": 10
+        }
+      ]
+    },
+    {
+      "name": "Glas Snijder",
+      "qty": 1,
+      "type": "Craft",
+      "tags": [
+        "Wrench",
+        "Blueprint",
+        "Metaalschroot",
+        "Rubber",
+        "Craft Parts",
+        "Staal",
+        "Koper"
+      ],
+      "mats": [
+        {
+          "n": "Wrench",
+          "q": 5
+        },
+        {
+          "n": "Blueprint Glas Snijder",
+          "q": 10
+        },
+        {
+          "n": "Metaalschroot",
+          "q": 5
+        },
+        {
+          "n": "Rubber",
+          "q": 5
+        },
+        {
+          "n": "Craft Parts",
+          "q": 5
+        },
+        {
+          "n": "Staal",
+          "q": 10
+        },
+        {
+          "n": "Koper",
+          "q": 10
+        }
+      ]
+    },
+    {
+      "name": "Fijne weegschaal",
+      "qty": 1,
+      "type": "Craft",
+      "tags": [
+        "Wrench",
+        "Blueprint",
+        "Electronic Kit",
+        "Koper",
+        "Plastic",
+        "Metaalschroot",
+        "IJzer",
+        "Elektronische schroot",
+        "Aluminium"
+      ],
+      "mats": [
+        {
+          "n": "Wrench",
+          "q": 5
+        },
+        {
+          "n": "Blueprint Weegschaal",
+          "q": 20
+        },
+        {
+          "n": "Electronic Kit",
+          "q": 1
+        },
+        {
+          "n": "Koper",
+          "q": 4
+        },
+        {
+          "n": "Plastic",
+          "q": 5
+        },
+        {
+          "n": "Metaalschroot",
+          "q": 5
+        },
+        {
+          "n": "IJzer",
+          "q": 5
+        },
+        {
+          "n": "Elektronische schroot",
+          "q": 8
+        },
+        {
+          "n": "Aluminium",
+          "q": 10
+        }
+      ]
+    },
+    {
+      "name": "Leeg zakje",
+      "qty": 5,
+      "type": "Craft",
+      "tags": [
+        "Hammer",
+        "Plastic"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 1
+        },
+        {
+          "n": "Plastic",
+          "q": 1
+        }
+      ]
+    },
+    {
+      "name": "Gieter",
+      "qty": 1,
+      "type": "Craft",
+      "tags": [
+        "Hammer",
+        "Aluminium",
+        "Koper",
+        "Metaalschroot"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 1
+        },
+        {
+          "n": "Aluminium",
+          "q": 3
+        },
+        {
+          "n": "Koper",
+          "q": 5
+        },
+        {
+          "n": "Metaalschroot",
+          "q": 5
+        }
+      ]
+    },
+    {
+      "name": "Goudpan",
+      "qty": 1,
+      "type": "Craft",
+      "tags": [
+        "Hammer",
+        "IJzer",
+        "Staal"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 1
+        },
+        {
+          "n": "IJzer",
+          "q": 5
+        },
+        {
+          "n": "Staal",
+          "q": 10
+        }
+      ]
+    },
+    {
+      "name": "Snoeischaar",
+      "qty": 1,
+      "type": "Craft",
+      "tags": [
+        "Hammer",
+        "Plastic",
+        "IJzer",
+        "Rubber"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 1
+        },
+        {
+          "n": "Plastic",
+          "q": 2
+        },
+        {
+          "n": "IJzer",
+          "q": 3
+        },
+        {
+          "n": "Rubber",
+          "q": 5
+        }
+      ]
+    },
+    {
+      "name": "Grinder",
+      "qty": 1,
+      "type": "Craft",
+      "tags": [
+        "Hammer",
+        "Rubber",
+        "IJzer",
+        "Plastic"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 1
+        },
+        {
+          "n": "Rubber",
+          "q": 2
+        },
+        {
+          "n": "IJzer",
+          "q": 4
+        },
+        {
+          "n": "Plastic",
+          "q": 6
+        }
+      ]
+    },
+    {
+      "name": "Pickaxe",
+      "qty": 1,
+      "type": "Craft",
+      "tags": [
+        "Hammer",
+        "Houten planken",
+        "IJzer",
+        "Acetaat Vezels"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 1
+        },
+        {
+          "n": "Houten planken",
+          "q": 2
+        },
+        {
+          "n": "IJzer",
+          "q": 5
+        },
+        {
+          "n": "Acetaat Vezels",
+          "q": 8
+        }
+      ]
+    },
+    {
+      "name": "Schep",
+      "qty": 1,
+      "type": "Craft",
+      "tags": [
+        "Hammer",
+        "Houten planken",
+        "IJzer",
+        "Acetaat Vezels"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 1
+        },
+        {
+          "n": "Houten planken",
+          "q": 2
+        },
+        {
+          "n": "IJzer",
+          "q": 5
+        },
+        {
+          "n": "Acetaat Vezels",
+          "q": 8
+        }
+      ]
+    },
+    {
+      "name": "Lege Spuit",
+      "qty": 3,
+      "type": "Craft",
+      "tags": [
+        "Hammer",
+        "Blueprint",
+        "Plastic",
+        "Aluminium",
+        "IJzer"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 1
+        },
+        {
+          "n": "Blueprint Lege Spuit",
+          "q": 5
+        },
+        {
+          "n": "Plastic",
+          "q": 1
+        },
+        {
+          "n": "Aluminium",
+          "q": 1
+        },
+        {
+          "n": "IJzer",
+          "q": 1
+        }
+      ]
+    },
+    {
+      "name": "Tuinhandschoenen",
+      "qty": 1,
+      "type": "Craft",
+      "tags": [
+        "Hammer",
+        "Stof",
+        "Acetaat Vezels"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 1
+        },
+        {
+          "n": "Stof",
+          "q": 5
+        },
+        {
+          "n": "Acetaat Vezels",
+          "q": 10
+        }
+      ]
+    },
+    {
+      "name": "Duffel Bag",
+      "qty": 1,
+      "type": "Craft",
+      "tags": [
+        "Hammer",
+        "Stof",
+        "Acetaat Vezels"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 1
+        },
+        {
+          "n": "Stof",
+          "q": 10
+        },
+        {
+          "n": "Acetaat Vezels",
+          "q": 15
+        }
+      ]
+    },
+    {
+      "name": "Body Armor",
+      "qty": 2,
+      "type": "Craft",
+      "tags": [
+        "Hammer",
+        "Blueprint",
+        "Aluminium",
+        "Metaalschroot",
+        "Craft Parts",
+        "Stof",
+        "Leer",
+        "Acetaat Vezels"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 5
+        },
+        {
+          "n": "Blueprint vest",
+          "q": 5
+        },
+        {
+          "n": "Aluminium",
+          "q": 1
+        },
+        {
+          "n": "Metaalschroot",
+          "q": 2
+        },
+        {
+          "n": "Craft Parts",
+          "q": 3
+        },
+        {
+          "n": "Stof",
+          "q": 5
+        },
+        {
+          "n": "Leer",
+          "q": 6
+        },
+        {
+          "n": "Acetaat Vezels",
+          "q": 10
+        }
+      ]
+    },
+    {
+      "name": "Thermiet",
+      "qty": 1,
+      "type": "Craft",
+      "tags": [
+        "Wrench",
+        "Blueprint",
+        "IJzer poeder",
+        "Aluminium poeder",
+        "Craft Parts",
+        "Elektronische schroot",
+        "Koper",
+        "Staal"
+      ],
+      "mats": [
+        {
+          "n": "Wrench",
+          "q": 10
+        },
+        {
+          "n": "Blueprint Thermiet",
+          "q": 20
+        },
+        {
+          "n": "IJzer poeder",
+          "q": 2
+        },
+        {
+          "n": "Aluminium poeder",
+          "q": 2
+        },
+        {
+          "n": "Craft Parts",
+          "q": 3
+        },
+        {
+          "n": "Elektronische schroot",
+          "q": 15
+        },
+        {
+          "n": "Koper",
+          "q": 25
+        },
+        {
+          "n": "Staal",
+          "q": 40
+        }
+      ]
+    },
+    {
+      "name": "Dynamiet",
+      "qty": 1,
+      "type": "Craft",
+      "tags": [
+        "Wrench",
+        "Blueprint Dynamiet",
+        "Houten planken",
+        "Aluminium poeder",
+        "IJzer poeder",
+        "Elektronische schroot",
+        "Staal",
+        "Koper"
+      ],
+      "mats": [
+        {
+          "n": "Wrench",
+          "q": 10
+        },
+        {
+          "n": "Blueprint Dynamiet",
+          "q": 20
+        },
+        {
+          "n": "Houten planken",
+          "q": 1
+        },
+        {
+          "n": "Aluminium poeder",
+          "q": 2
+        },
+        {
+          "n": "IJzer poeder",
+          "q": 3
+        },
+        {
+          "n": "Elektronische schroot",
+          "q": 15
+        },
+        {
+          "n": "Staal",
+          "q": 35
+        },
+        {
+          "n": "Koper",
+          "q": 40
+        }
+      ]
+    },
+    {
+      "name": "C4",
+      "qty": 1,
+      "type": "Craft",
+      "tags": [
+        "Wrench",
+        "Blueprint",
+        "IJzer poeder",
+        "Aluminium poeder",
+        "Elektronische schroot",
+        "Staal",
+        "Koper"
+      ],
+      "mats": [
+        {
+          "n": "Wrench",
+          "q": 10
+        },
+        {
+          "n": "Blueprint C4",
+          "q": 20
+        },
+        {
+          "n": "IJzer poeder",
+          "q": 3
+        },
+        {
+          "n": "Aluminium poeder",
+          "q": 3
+        },
+        {
+          "n": "Elektronische schroot",
+          "q": 15
+        },
+        {
+          "n": "Staal",
+          "q": 30
+        },
+        {
+          "n": "Koper",
+          "q": 35
+        }
+      ]
+    },
+    {
+      "name": "Diamandboormachine",
+      "qty": 1,
+      "type": "Craft",
+      "tags": [
+        "Wrench",
+        "Blueprint",
+        "Electronic Kit",
+        "IJzer poeder",
+        "Ongesneden diamant",
+        "Kristallijn",
+        "Craft Parts",
+        "Elektronische schroot",
+        "Rubber",
+        "Koper"
+      ],
+      "mats": [
+        {
+          "n": "Wrench",
+          "q": 15
+        },
+        {
+          "n": "Blueprint Diamandboormachine",
+          "q": 25
+        },
+        {
+          "n": "Electronic Kit",
+          "q": 1
+        },
+        {
+          "n": "IJzer poeder",
+          "q": 1
+        },
+        {
+          "n": "Ongesneden diamant",
+          "q": 1
+        },
+        {
+          "n": "Kristallijn",
+          "q": 2
+        },
+        {
+          "n": "Craft Parts",
+          "q": 5
+        },
+        {
+          "n": "Elektronische schroot",
+          "q": 15
+        },
+        {
+          "n": "Rubber",
+          "q": 20
+        },
+        {
+          "n": "Koper",
+          "q": 30
+        }
+      ]
+    },
+    {
+      "name": "Laser Drill",
+      "qty": 1,
+      "type": "Craft",
+      "tags": [
+        "Wrench",
+        "Blueprint",
+        "Electronic Kit",
+        "Kristallijn",
+        "Koper",
+        "Craft Parts",
+        "Rubber",
+        "Elektronische schroot",
+        "Metaalschroot"
+      ],
+      "mats": [
+        {
+          "n": "Wrench",
+          "q": 15
+        },
+        {
+          "n": "Blueprint Laser Drill",
+          "q": 25
+        },
+        {
+          "n": "Electronic Kit",
+          "q": 1
+        },
+        {
+          "n": "Kristallijn",
+          "q": 5
+        },
+        {
+          "n": "Koper",
+          "q": 10
+        },
+        {
+          "n": "Craft Parts",
+          "q": 15
+        },
+        {
+          "n": "Rubber",
+          "q": 15
+        },
+        {
+          "n": "Elektronische schroot",
+          "q": 20
+        },
+        {
+          "n": "Metaalschroot",
+          "q": 20
+        }
+      ]
+    },
+    {
+      "name": "Trojan USB",
+      "qty": 1,
+      "type": "Craft",
+      "tags": [
+        "Wrench",
+        "Blueprint",
+        "Staal",
+        "Aluminium poeder",
+        "Elektronische schroot",
+        "Plastic"
+      ],
+      "mats": [
+        {
+          "n": "Wrench",
+          "q": 10
+        },
+        {
+          "n": "Blueprint Trojan USB",
+          "q": 10
+        },
+        {
+          "n": "Staal",
+          "q": 2
+        },
+        {
+          "n": "Aluminium poeder",
+          "q": 3
+        },
+        {
+          "n": "Elektronische schroot",
+          "q": 5
+        },
+        {
+          "n": "Plastic",
+          "q": 5
+        }
+      ]
+    },
+    {
+      "name": "Gasbrander",
+      "qty": 1,
+      "type": "Craft",
+      "tags": [
+        "Wrench",
+        "Blueprint",
+        "IJzer poeder",
+        "Elektronische schroot",
+        "Craft Parts",
+        "Koper",
+        "Rubber",
+        "Metaalschroot"
+      ],
+      "mats": [
+        {
+          "n": "Wrench",
+          "q": 15
+        },
+        {
+          "n": "Blueprint Gasbrander",
+          "q": 25
+        },
+        {
+          "n": "IJzer poeder",
+          "q": 3
+        },
+        {
+          "n": "Elektronische schroot",
+          "q": 5
+        },
+        {
+          "n": "Craft Parts",
+          "q": 10
+        },
+        {
+          "n": "Koper",
+          "q": 10
+        },
+        {
+          "n": "Rubber",
+          "q": 15
+        },
+        {
+          "n": "Metaalschroot",
+          "q": 20
+        }
+      ]
+    },
+    {
+      "name": "Beginnersbaken",
+      "qty": 1,
+      "type": "Craft",
+      "tags": [
+        "Wrench",
+        "Electronic Kit",
+        "IJzer poeder",
+        "Kristallijn",
+        "Craft Parts",
+        "Rubber",
+        "Elektronische schroot",
+        "Metaalschroot",
+        "20x Koper"
+      ],
+      "mats": [
+        {
+          "n": "Wrench",
+          "q": 15
+        },
+        {
+          "n": "Electronic Kit",
+          "q": 1
+        },
+        {
+          "n": "IJzer poeder",
+          "q": 1
+        },
+        {
+          "n": "Kristallijn",
+          "q": 1
+        },
+        {
+          "n": "Craft Parts",
+          "q": 10
+        },
+        {
+          "n": "Rubber",
+          "q": 10
+        },
+        {
+          "n": "Elektronische schroot",
+          "q": 10
+        },
+        {
+          "n": "Metaalschroot",
+          "q": 15
+        },
+        {
+          "n": "Koper",
+          "q": 20
+        }
+      ]
+    },
+    {
+      "name": "Lustrous Locator",
+      "qty": 1,
+      "type": "Craft",
+      "tags": [
+        "Wrench",
+        "Electronic Kit",
+        "Kristallijn",
+        "IJzer poeder",
+        "Craft Parts",
+        "Rubber",
+        "Elektronische schroot",
+        "Metaalschroot",
+        "Koper"
+      ],
+      "mats": [
+        {
+          "n": "Wrench",
+          "q": 15
+        },
+        {
+          "n": "Electronic Kit",
+          "q": 1
+        },
+        {
+          "n": "Kristallijn",
+          "q": 1
+        },
+        {
+          "n": "IJzer poeder",
+          "q": 2
+        },
+        {
+          "n": "Craft Parts",
+          "q": 10
+        },
+        {
+          "n": "Rubber",
+          "q": 10
+        },
+        {
+          "n": "Elektronische schroot",
+          "q": 10
+        },
+        {
+          "n": "Metaalschroot",
+          "q": 15
+        },
+        {
+          "n": "Koper",
+          "q": 20
+        }
+      ]
+    },
+    {
+      "name": "Schatzoeker",
+      "qty": 1,
+      "type": "Craft",
+      "tags": [
+        "Wrench",
+        "Electronic Kit",
+        "Kristallijn",
+        "IJzer poeder",
+        "Craft Parts",
+        "Rubber",
+        "Elektronische schroot",
+        "Metaalschroot",
+        "Koper"
+      ],
+      "mats": [
+        {
+          "n": "Wrench",
+          "q": 15
+        },
+        {
+          "n": "Electronic Kit",
+          "q": 1
+        },
+        {
+          "n": "Kristallijn",
+          "q": 1
+        },
+        {
+          "n": "IJzer poeder",
+          "q": 3
+        },
+        {
+          "n": "Craft Parts",
+          "q": 10
+        },
+        {
+          "n": "Rubber",
+          "q": 10
+        },
+        {
+          "n": "Elektronische schroot",
+          "q": 10
+        },
+        {
+          "n": "Metaalschroot",
+          "q": 15
+        },
+        {
+          "n": "Koper",
+          "q": 25
+        }
+      ]
+    },
+    {
+      "name": "Goudzoekers Graal",
+      "qty": 1,
+      "type": "Craft",
+      "tags": [
+        "Wrench",
+        "Electronic Kit",
+        "Kristallijn",
+        "IJzer poeder",
+        "Rubber",
+        "Elektronische schroot",
+        "Craft Parts",
+        "Metaalschroot",
+        "Koper"
+      ],
+      "mats": [
+        {
+          "n": "Wrench",
+          "q": 15
+        },
+        {
+          "n": "Electronic Kit",
+          "q": 1
+        },
+        {
+          "n": "Kristallijn",
+          "q": 1
+        },
+        {
+          "n": "IJzer poeder",
+          "q": 4
+        },
+        {
+          "n": "Rubber",
+          "q": 10
+        },
+        {
+          "n": "Elektronische schroot",
+          "q": 10
+        },
+        {
+          "n": "Craft Parts",
+          "q": 15
+        },
+        {
+          "n": "Metaalschroot",
+          "q": 15
+        },
+        {
+          "n": "Koper",
+          "q": 25
+        }
+      ]
+    },
+    {
+      "name": "Archeo Ace",
+      "qty": 1,
+      "type": "Craft",
+      "tags": [
+        "Wrench",
+        "Electronic Kit",
+        "Kristallijn",
+        "IJzer poeder",
+        "Rubber",
+        "Elektronische schroot",
+        "Metaalschroot",
+        "Craft Parts",
+        "Koper"
+      ],
+      "mats": [
+        {
+          "n": "Wrench",
+          "q": 15
+        },
+        {
+          "n": "Electronic Kit",
+          "q": 1
+        },
+        {
+          "n": "Kristallijn",
+          "q": 1
+        },
+        {
+          "n": "IJzer poeder",
+          "q": 5
+        },
+        {
+          "n": "Rubber",
+          "q": 10
+        },
+        {
+          "n": "Elektronische schroot",
+          "q": 10
+        },
+        {
+          "n": "Metaalschroot",
+          "q": 15
+        },
+        {
+          "n": "Craft Parts",
+          "q": 20
+        },
+        {
+          "n": "Koper",
+          "q": 25
+        }
+      ]
+    },
+    {
+      "name": "Ijzer poeder",
+      "qty": 2,
+      "type": "Craft",
+      "tags": [
+        "Hammer",
+        "Glasplaat",
+        "Kristallijn",
+        "IJzer"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 1
+        },
+        {
+          "n": "Glasplaat",
+          "q": 2
+        },
+        {
+          "n": "Kristallijn",
+          "q": 2
+        },
+        {
+          "n": "IJzer",
+          "q": 5
+        }
+      ]
+    },
+    {
+      "name": "Aluminium poeder",
+      "qty": 2,
+      "type": "Craft",
+      "tags": [
+        "Hammer",
+        "Kristallijn",
+        "Aluminium"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 1
+        },
+        {
+          "n": "Kristallijn",
+          "q": 2
+        },
+        {
+          "n": "Aluminium",
+          "q": 4
+        }
+      ]
+    },
+    {
+      "name": "Kristalijn",
+      "qty": 1,
+      "type": "Craft",
+      "tags": [
+        "Hammer",
+        "Robijn"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 1
+        },
+        {
+          "n": "Robijn",
+          "q": 1
+        }
+      ]
+    },
+    {
+      "name": "Aluminium Folie",
+      "qty": 3,
+      "type": "Craft",
+      "tags": [
+        "Hammer",
+        "Gesmolten Aluminium"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 1
+        },
+        {
+          "n": "Gesmolten Aluminium",
+          "q": 1
+        }
+      ]
+    },
+    {
+      "name": "Nylon Touw",
+      "qty": 1,
+      "type": "Craft",
+      "tags": [
+        "Wrench",
+        "Kristallijn",
+        "Gesmolten Aluminium",
+        "Rubber",
+        "Stof",
+        "Acetaat Vezels",
+        "Gesmolten Plastic"
+      ],
+      "mats": [
+        {
+          "n": "Wrench",
+          "q": 15
+        },
+        {
+          "n": "Kristallijn",
+          "q": 1
+        },
+        {
+          "n": "Gesmolten Aluminium",
+          "q": 3
+        },
+        {
+          "n": "Rubber",
+          "q": 5
+        },
+        {
+          "n": "Stof",
+          "q": 8
+        },
+        {
+          "n": "Acetaat Vezels",
+          "q": 10
+        },
+        {
+          "n": "Gesmolten Plastic",
+          "q": 64
+        }
+      ]
+    },
+    {
+      "name": "Crowbar",
+      "qty": 1,
+      "type": "Craft",
+      "tags": [
+        "Hammer",
+        "Rubber",
+        "Craft Parts",
+        "Staal",
+        "Metaalschroot"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 20
+        },
+        {
+          "n": "Rubber",
+          "q": 5
+        },
+        {
+          "n": "Craft Parts",
+          "q": 10
+        },
+        {
+          "n": "Staal",
+          "q": 15
+        },
+        {
+          "n": "Metaalschroot",
+          "q": 20
+        }
+      ]
+    },
+    {
+      "name": "Jutten Zak",
+      "qty": 1,
+      "type": "Craft",
+      "tags": [
+        "Wrench",
+        "Nylon Touw",
+        "Craft Parts",
+        "Leer",
+        "Stof",
+        "Acetaat Vezels"
+      ],
+      "mats": [
+        {
+          "n": "Wrench",
+          "q": 20
+        },
+        {
+          "n": "Nylon Touw",
+          "q": 2
+        },
+        {
+          "n": "Craft Parts",
+          "q": 5
+        },
+        {
+          "n": "Leer",
+          "q": 10
+        },
+        {
+          "n": "Stof",
+          "q": 20
+        },
+        {
+          "n": "Acetaat Vezels",
+          "q": 25
+        }
+      ]
+    },
+    {
+      "name": "Adrenaline Injectie",
+      "qty": 1,
+      "type": "Craft",
+      "tags": [
+        "Adrenaline Ampul",
+        "Lege spuit",
+        "Alcohol Doekje",
+        "Geld"
+      ],
+      "mats": [
+        {
+          "n": "Adrenaline Ampul",
+          "q": 1
+        },
+        {
+          "n": "Lege spuit",
+          "q": 1
+        },
+        {
+          "n": "Alcohol Doekje",
+          "q": 2
+        },
+        {
+          "n": "Geld",
+          "q": 3000
+        }
+      ]
+    },
+    {
+      "name": "9MM Box",
+      "qty": 2,
+      "type": "Weapon Craft",
+      "tags": [
+        "Blueprint",
+        "Hammer",
+        "Staal",
+        "Koper",
+        "Papier",
+        "Craft Parts",
+        "Metaalschroot",
+        "Kogelhuls"
+      ],
+      "mats": [
+        {
+          "n": "Blueprint ammo-9",
+          "q": 5
+        },
+        {
+          "n": "Hammer %",
+          "q": 5
+        },
+        {
+          "n": "Staal",
+          "q": 2
+        },
+        {
+          "n": "Koper",
+          "q": 2
+        },
+        {
+          "n": "Papier",
+          "q": 2
+        },
+        {
+          "n": "Craft Parts",
+          "q": 3
+        },
+        {
+          "n": "Metaalschroot",
+          "q": 4
+        },
+        {
+          "n": "Kogelhuls",
+          "q": 10
+        }
+      ]
+    },
+    {
+      "name": ".45 ACP Box",
+      "qty": 2,
+      "type": "Weapon Craft",
+      "tags": [
+        "Hammer",
+        "Staal",
+        "Koper",
+        "Papier",
+        "Craft Parts",
+        "Metaalschroot",
+        "Kogelhuls"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 5
+        },
+        {
+          "n": "Staal",
+          "q": 2
+        },
+        {
+          "n": "Koper",
+          "q": 2
+        },
+        {
+          "n": "Papier",
+          "q": 2
+        },
+        {
+          "n": "Craft Parts",
+          "q": 3
+        },
+        {
+          "n": "Metaalschroot",
+          "q": 4
+        },
+        {
+          "n": "Kogelhuls",
+          "q": 10
+        }
+      ]
+    },
+    {
+      "name": "Wapen reparatie kit",
+      "qty": 2,
+      "type": "Weapon Craft",
+      "tags": [
+        "Hammer",
+        "Craft Parts",
+        "Acetaat Vezels",
+        "Rubber",
+        "Metaalschroot"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 5
+        },
+        {
+          "n": "Craft Parts",
+          "q": 3
+        },
+        {
+          "n": "Acetaat Vezels",
+          "q": 10
+        },
+        {
+          "n": "Rubber",
+          "q": 15
+        },
+        {
+          "n": "Metaalschroot",
+          "q": 20
+        }
+      ]
+    },
+    {
+      "name": "SNS Pistol",
+      "qty": 1,
+      "type": "Weapon Craft",
+      "tags": [
+        "Wrench",
+        "SNS Slide",
+        "SNS Frame",
+        "SNS Trigger",
+        "SNS Grip",
+        "Rubber",
+        "Staal",
+        "Metaalschroot",
+        "Craft Parts"
+      ],
+      "mats": [
+        {
+          "n": "Wrench %",
+          "q": 30
+        },
+        {
+          "n": "SNS Slide",
+          "q": 1
+        },
+        {
+          "n": "SNS Frame",
+          "q": 1
+        },
+        {
+          "n": "SNS Trigger",
+          "q": 1
+        },
+        {
+          "n": "SNS Grip",
+          "q": 1
+        },
+        {
+          "n": "Rubber",
+          "q": 5
+        },
+        {
+          "n": "Staal",
+          "q": 8
+        },
+        {
+          "n": "Metaalschroot",
+          "q": 10
+        },
+        {
+          "n": "Craft Parts",
+          "q": 30
+        }
+      ]
+    },
+    {
+      "name": "SNS Pistol MK2",
+      "qty": 1,
+      "type": "Weapon Craft",
+      "tags": [
+        "Wrench",
+        "SNS Slide",
+        "SNS Frame",
+        "SNS Trigger",
+        "SNS Grip",
+        "Rubber",
+        "Staal",
+        "Metaalschroot",
+        "Craft Parts"
+      ],
+      "mats": [
+        {
+          "n": "Wrench %",
+          "q": 30
+        },
+        {
+          "n": "SNS Slide",
+          "q": 1
+        },
+        {
+          "n": "SNS Frame",
+          "q": 1
+        },
+        {
+          "n": "SNS Trigger",
+          "q": 1
+        },
+        {
+          "n": "SNS Grip",
+          "q": 1
+        },
+        {
+          "n": "Rubber",
+          "q": 5
+        },
+        {
+          "n": "Staal",
+          "q": 10
+        },
+        {
+          "n": "Metaalschroot",
+          "q": 15
+        },
+        {
+          "n": "Craft Parts",
+          "q": 30
+        }
+      ]
+    },
+    {
+      "name": "P890",
+      "qty": 1,
+      "type": "Weapon Craft",
+      "tags": [
+        "Wrench",
+        "P890 Slide",
+        "P890 Frame",
+        "P890 Trigger",
+        "P890 Grip",
+        "Rubber",
+        "Staal",
+        "Metaalschroot",
+        "Craft Parts"
+      ],
+      "mats": [
+        {
+          "n": "Wrench %",
+          "q": 60
+        },
+        {
+          "n": "P890 Slide",
+          "q": 1
+        },
+        {
+          "n": "P890 Frame",
+          "q": 1
+        },
+        {
+          "n": "P890 Trigger",
+          "q": 1
+        },
+        {
+          "n": "P890 Grip",
+          "q": 1
+        },
+        {
+          "n": "Rubber",
+          "q": 20
+        },
+        {
+          "n": "Staal",
+          "q": 30
+        },
+        {
+          "n": "Metaalschroot",
+          "q": 25
+        },
+        {
+          "n": "Craft Parts",
+          "q": 50
+        }
+      ]
+    },
+    {
+      "name": "Suppressor",
+      "qty": 1,
+      "type": "Weapon Craft",
+      "tags": [
+        "Wrench",
+        "Staal",
+        "Craft Parts",
+        "Koper",
+        "Metaalschroot"
+      ],
+      "mats": [
+        {
+          "n": "Wrench %",
+          "q": 20
+        },
+        {
+          "n": "Staal",
+          "q": 10
+        },
+        {
+          "n": "Craft Parts",
+          "q": 10
+        },
+        {
+          "n": "Koper",
+          "q": 10
+        },
+        {
+          "n": "Metaalschroot",
+          "q": 20
+        }
+      ]
+    },
+    {
+      "name": "Extended Pistol Clip",
+      "qty": 1,
+      "type": "Weapon Craft",
+      "tags": [
+        "Wrench",
+        "Staal",
+        "Craft Parts",
+        "Koper",
+        "Metaalschroot"
+      ],
+      "mats": [
+        {
+          "n": "Wrench %",
+          "q": 20
+        },
+        {
+          "n": "Staal",
+          "q": 15
+        },
+        {
+          "n": "Craft Parts",
+          "q": 15
+        },
+        {
+          "n": "Koper",
+          "q": 15
+        },
+        {
+          "n": "Metaalschroot",
+          "q": 20
+        }
+      ]
+    },
+    {
+      "name": "Dagger",
+      "qty": 1,
+      "type": "Weapon Craft",
+      "tags": [
+        "Hammer",
+        "Rubber",
+        "Craft Parts",
+        "Staal",
+        "Metaalschroot"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 20
+        },
+        {
+          "n": "Rubber",
+          "q": 5
+        },
+        {
+          "n": "Craft Parts",
+          "q": 10
+        },
+        {
+          "n": "Staal",
+          "q": 15
+        },
+        {
+          "n": "Metaalschroot",
+          "q": 20
+        }
+      ]
+    },
+    {
+      "name": "Crowbar",
+      "qty": 1,
+      "type": "Weapon Craft",
+      "tags": [
+        "Hammer",
+        "Rubber",
+        "Craft Parts",
+        "Staal",
+        "Metaalschroot"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 20
+        },
+        {
+          "n": "Rubber",
+          "q": 5
+        },
+        {
+          "n": "Craft Parts",
+          "q": 5
+        },
+        {
+          "n": "Staal",
+          "q": 10
+        },
+        {
+          "n": "Metaalschroot",
+          "q": 10
+        }
+      ]
+    },
+    {
+      "name": "Knife",
+      "qty": 1,
+      "type": "Weapon Craft",
+      "tags": [
+        "Hammer",
+        "Rubber",
+        "Craft Parts",
+        "Staal",
+        "Metaalschroot"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 20
+        },
+        {
+          "n": "Rubber",
+          "q": 5
+        },
+        {
+          "n": "Craft Parts",
+          "q": 10
+        },
+        {
+          "n": "Staal",
+          "q": 15
+        },
+        {
+          "n": "Metaalschroot",
+          "q": 20
+        }
+      ]
+    },
+    {
+      "name": "Machete",
+      "qty": 1,
+      "type": "Weapon Craft",
+      "tags": [
+        "Hammer",
+        "Rubber",
+        "Craft Parts",
+        "Staal",
+        "Metaalschroot"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 20
+        },
+        {
+          "n": "Rubber",
+          "q": 5
+        },
+        {
+          "n": "Craft Parts",
+          "q": 10
+        },
+        {
+          "n": "Staal",
+          "q": 15
+        },
+        {
+          "n": "Metaalschroot",
+          "q": 20
+        }
+      ]
+    },
+    {
+      "name": "Battle Axe",
+      "qty": 1,
+      "type": "Weapon Craft",
+      "tags": [
+        "Hammer",
+        "Rubber",
+        "Craft Parts",
+        "Staal",
+        "Metaalschroot"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 20
+        },
+        {
+          "n": "Rubber",
+          "q": 5
+        },
+        {
+          "n": "Craft Parts",
+          "q": 10
+        },
+        {
+          "n": "Staal",
+          "q": 15
+        },
+        {
+          "n": "Metaalschroot",
+          "q": 20
+        }
+      ]
+    },
+    {
+      "name": "Bat",
+      "qty": 1,
+      "type": "Weapon Craft",
+      "tags": [
+        "Hammer",
+        "Rubber",
+        "Craft Parts",
+        "Staal",
+        "Metaalschroot"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 20
+        },
+        {
+          "n": "Rubber",
+          "q": 3
+        },
+        {
+          "n": "Craft Parts",
+          "q": 10
+        },
+        {
+          "n": "Staal",
+          "q": 10
+        },
+        {
+          "n": "Metaalschroot",
+          "q": 15
+        }
+      ]
+    },
+    {
+      "name": "Knuckle Dusters",
+      "qty": 1,
+      "type": "Weapon Craft",
+      "tags": [
+        "Hammer",
+        "Staal",
+        "Craft Parts",
+        "Metaalschroot"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 20
+        },
+        {
+          "n": "Staal",
+          "q": 10
+        },
+        {
+          "n": "Craft Parts",
+          "q": 10
+        },
+        {
+          "n": "Metaalschroot",
+          "q": 15
+        }
+      ]
+    },
+    {
+      "name": "Switchblade",
+      "qty": 1,
+      "type": "Weapon Craft",
+      "tags": [
+        "Hammer",
+        "Craft Parts",
+        "Staal",
+        "Metaalschroot"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 20
+        },
+        {
+          "n": "Craft Parts",
+          "q": 10
+        },
+        {
+          "n": "Staal",
+          "q": 15
+        },
+        {
+          "n": "Metaalschroot",
+          "q": 15
+        }
+      ]
+    },
+    {
+      "name": "Smoke Grenade",
+      "qty": 1,
+      "type": "Weapon Craft",
+      "tags": [
+        "Hammer",
+        "Staal",
+        "Craft Parts",
+        "Metaalschroot"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 20
+        },
+        {
+          "n": "Staal",
+          "q": 5
+        },
+        {
+          "n": "Craft Parts",
+          "q": 5
+        },
+        {
+          "n": "Metaalschroot",
+          "q": 10
+        }
+      ]
+    },
+    {
+      "name": "Armor Plate",
+      "qty": 1,
+      "type": "Weapon Craft",
+      "tags": [
+        "Hammer",
+        "Craft Parts",
+        "Staal",
+        "Metaalschroot"
+      ],
+      "mats": [
+        {
+          "n": "Hammer %",
+          "q": 10
+        },
+        {
+          "n": "Craft Parts",
+          "q": 3
+        },
+        {
+          "n": "Staal",
+          "q": 10
+        },
+        {
+          "n": "Metaalschroot",
+          "q": 10
+        }
       ]
     }
   ]
