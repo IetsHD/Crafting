@@ -4,33 +4,106 @@
   "icon": "🔥",
   "items": [
     {
-      "name": "IJzeren Staaf",
+      "name": "Gesmolten Aluminium",
       "qty": 1,
-      "type": "Vuilnisoven",
-      "tags": ["Grondstof", "Metaal"],
+      "type": "Furnace",
+      "tags": [
+        "Aluminium"
+      ],
       "mats": [
-        { "n": "Schroot", "q": 3 },
-        { "n": "Houtskool", "q": 1 }
+        {
+          "n": "Aluminium",
+          "q": 3
+        }
       ]
     },
     {
-      "name": "Koperen Staaf",
+      "name": "Gesmolten Goud",
       "qty": 1,
-      "type": "Vuilnisoven",
-      "tags": ["Grondstof", "Metaal"],
+      "type": "Furnace",
+      "tags": [
+        "Gouderts"
+      ],
       "mats": [
-        { "n": "Koperdraad", "q": 4 },
-        { "n": "Houtskool", "q": 1 }
+        {
+          "n": "Gouderts",
+          "q": 2
+        }
       ]
     },
     {
-      "name": "Aluminium Staaf",
+      "name": "Gesmolten Plastic",
       "qty": 1,
-      "type": "Vuilnisoven",
-      "tags": ["Grondstof", "Metaal"],
+      "type": "Furnace",
+      "tags": [
+        "Gouderts"
+      ],
       "mats": [
-        { "n": "Blikjes", "q": 6 },
-        { "n": "Houtskool", "q": 1 }
+        {
+          "n": "Plastic",
+          "q": 3
+        }
+      ]
+    },
+    {
+      "name": "Ijzer",
+      "qty": 1,
+      "type": "Furnace",
+      "tags": [
+        "Ijzererts"
+      ],
+      "mats": [
+        {
+          "n": "Ijzererts",
+          "q": 1
+        }
+      ]
+    },
+    {
+      "name": "Koper",
+      "qty": 1,
+      "type": "Furnace",
+      "tags": [
+        "Kopererts"
+      ],
+      "mats": [
+        {
+          "n": "Kopererts",
+          "q": 1
+        }
+      ]
+    },
+    {
+      "name": "Staal",
+      "qty": 1,
+      "type": "Furnace",
+      "tags": [
+        "Ijzererts",
+        "Carbon"
+      ],
+      "mats": [
+        {
+          "n": "Ijzererts",
+          "q": 1
+        },
+        {
+          "n": "Carbon",
+          "q": 1
+        }
+      ]
+    },
+    {
+      "name": "Zilverenstaaf",
+      "qty": 1,
+      "type": "Furnace",
+      "tags": [
+        "Zilvererts"
+      ],
+      "mats": [
+        {
+          "n": "Zilvererts",
+          "q": 2
+        }
       ]
     }
   ]

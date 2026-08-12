@@ -4,33 +4,580 @@
   "icon": "💍",
   "items": [
     {
-      "name": "Kroonkurk Ring",
+      "name": "Smaragd",
       "qty": 1,
-      "type": "Sieradenbankje",
-      "tags": ["Sieraad"],
+      "type": "Jewelry",
+      "tags": [
+        "Ongesneden smaragd"
+      ],
       "mats": [
-        { "n": "Kroonkurk", "q": 1 },
-        { "n": "Koperdraad", "q": 1 }
+        {
+          "n": "Ongesneden smaragd",
+          "q": 1
+        }
       ]
     },
     {
-      "name": "Bottleglas Ketting",
+      "name": "Diamant",
       "qty": 1,
-      "type": "Sieradenbankje",
-      "tags": ["Sieraad"],
+      "type": "Jewelry",
+      "tags": [
+        "Ongesneden diamant"
+      ],
       "mats": [
-        { "n": "Gerecycled Glas", "q": 2 },
-        { "n": "Touw", "q": 1 }
+        {
+          "n": "Ongesneden diamant",
+          "q": 1
+        }
       ]
     },
     {
-      "name": "Blikjes Armband",
+      "name": "Robijn",
       "qty": 1,
-      "type": "Sieradenbankje",
-      "tags": ["Sieraad"],
+      "type": "Jewelry",
+      "tags": [
+        "Ongesneden robijn"
+      ],
       "mats": [
-        { "n": "Blikjes", "q": 3 },
-        { "n": "Touw", "q": 1 }
+        {
+          "n": "Ongesneden robijn",
+          "q": 1
+        }
+      ]
+    },
+    {
+      "name": "Saffier",
+      "qty": 1,
+      "type": "Jewelry",
+      "tags": [
+        "Ongesneden saffier"
+      ],
+      "mats": [
+        {
+          "n": "Ongesneden saffier",
+          "q": 1
+        }
+      ]
+    },
+    {
+      "name": "Gouden Ring",
+      "qty": 1,
+      "type": "Jewelry",
+      "tags": [
+        "Gesmolten Goud"
+      ],
+      "mats": [
+        {
+          "n": "Gesmolten Goud",
+          "q": 1
+        }
+      ]
+    },
+    {
+      "name": "Zilveren Ring",
+      "qty": 1,
+      "type": "Jewelry",
+      "tags": [
+        "Zilverenstaaf"
+      ],
+      "mats": [
+        {
+          "n": "Zilverenstaaf",
+          "q": 1
+        }
+      ]
+    },
+    {
+      "name": "Gouden Oorbellen",
+      "qty": 1,
+      "type": "Jewelry",
+      "tags": [
+        "Gesmolten Goud"
+      ],
+      "mats": [
+        {
+          "n": "Gesmolten Goud",
+          "q": 1
+        }
+      ]
+    },
+    {
+      "name": "Zilveren Oorbellen",
+      "qty": 1,
+      "type": "Jewelry",
+      "tags": [
+        "Zilverenstaaf"
+      ],
+      "mats": [
+        {
+          "n": "Zilverenstaaf",
+          "q": 1
+        }
+      ]
+    },
+    {
+      "name": "Gouden Ketting",
+      "qty": 1,
+      "type": "Jewelry",
+      "tags": [
+        "Gesmolten Goud"
+      ],
+      "mats": [
+        {
+          "n": "Gesmolten Goud",
+          "q": 1
+        }
+      ]
+    },
+    {
+      "name": "Zilveren Ketting",
+      "qty": 1,
+      "type": "Jewelry",
+      "tags": [
+        "Zilverenstaaf"
+      ],
+      "mats": [
+        {
+          "n": "Zilverenstaaf",
+          "q": 1
+        }
+      ]
+    },
+    {
+      "name": "Gouden Ring - Smaragd",
+      "qty": 1,
+      "type": "Jewelry",
+      "tags": [
+        "Gouden Ring",
+        "Smaragd"
+      ],
+      "mats": [
+        {
+          "n": "Gouden Ring",
+          "q": 1
+        },
+        {
+          "n": "Smaragd",
+          "q": 2
+        }
+      ]
+    },
+    {
+      "name": "Gouden Ring - Diamant",
+      "qty": 1,
+      "type": "Jewelry",
+      "tags": [
+        "Gouden Ring",
+        "Diamant"
+      ],
+      "mats": [
+        {
+          "n": "Gouden Ring",
+          "q": 1
+        },
+        {
+          "n": "Diamant",
+          "q": 2
+        }
+      ]
+    },
+    {
+      "name": "Gouden Ring - Robijn",
+      "qty": 1,
+      "type": "Jewelry",
+      "tags": [
+        "Gouden Ring",
+        "Robijn"
+      ],
+      "mats": [
+        {
+          "n": "Gouden Ring",
+          "q": 1
+        },
+        {
+          "n": "Robijn",
+          "q": 2
+        }
+      ]
+    },
+    {
+      "name": "Gouden Ring - Saffier",
+      "qty": 1,
+      "type": "Jewelry",
+      "tags": [
+        "Gouden Ring",
+        "Saffier"
+      ],
+      "mats": [
+        {
+          "n": "Gouden Ring",
+          "q": 1
+        },
+        {
+          "n": "Saffier",
+          "q": 2
+        }
+      ]
+    },
+    {
+      "name": "Gouden Oorbellen - Diamant",
+      "qty": 1,
+      "type": "Jewelry",
+      "tags": [
+        "Gouden - Oorbellen",
+        "Diamant"
+      ],
+      "mats": [
+        {
+          "n": "Gouden - Oorbellen",
+          "q": 1
+        },
+        {
+          "n": "Diamant",
+          "q": 2
+        }
+      ]
+    },
+    {
+      "name": "Gouden Oorbellen - Smaragd",
+      "qty": 1,
+      "type": "Jewelry",
+      "tags": [
+        "Gouden - Oorbellen",
+        "Smaragd"
+      ],
+      "mats": [
+        {
+          "n": "Gouden - Oorbellen",
+          "q": 1
+        },
+        {
+          "n": "Smaragd",
+          "q": 2
+        }
+      ]
+    },
+    {
+      "name": "Gouden Oorbellen - Robijn",
+      "qty": 1,
+      "type": "Jewelry",
+      "tags": [
+        "Gouden - Oorbellen",
+        "Robijn"
+      ],
+      "mats": [
+        {
+          "n": "Gouden - Oorbellen",
+          "q": 1
+        },
+        {
+          "n": "Robijn",
+          "q": 2
+        }
+      ]
+    },
+    {
+      "name": "Gouden Oorbellen - Saffier",
+      "qty": 1,
+      "type": "Jewelry",
+      "tags": [
+        "Gouden - Oorbellen",
+        "Saffier"
+      ],
+      "mats": [
+        {
+          "n": "Gouden - Oorbellen",
+          "q": 1
+        },
+        {
+          "n": "Saffier",
+          "q": 2
+        }
+      ]
+    },
+    {
+      "name": "Gouden Ketting - Diamant",
+      "qty": 1,
+      "type": "Jewelry",
+      "tags": [
+        "Gouden ketting",
+        "Diamant"
+      ],
+      "mats": [
+        {
+          "n": "Gouden ketting",
+          "q": 1
+        },
+        {
+          "n": "Diamant",
+          "q": 2
+        }
+      ]
+    },
+    {
+      "name": "Gouden Ketting - Smaragd",
+      "qty": 1,
+      "type": "Jewelry",
+      "tags": [
+        "Gouden ketting",
+        "Smaragd"
+      ],
+      "mats": [
+        {
+          "n": "Gouden ketting",
+          "q": 1
+        },
+        {
+          "n": "Smaragd",
+          "q": 3
+        }
+      ]
+    },
+    {
+      "name": "Gouden Ketting - Robijn",
+      "qty": 1,
+      "type": "Jewelry",
+      "tags": [
+        "Gouden ketting",
+        "Robijn"
+      ],
+      "mats": [
+        {
+          "n": "Gouden ketting",
+          "q": 1
+        },
+        {
+          "n": "Robijn",
+          "q": 3
+        }
+      ]
+    },
+    {
+      "name": "Zilveren Ring - Diamant",
+      "qty": 1,
+      "type": "Jewelry",
+      "tags": [
+        "Zilveren Ring",
+        "Diamant"
+      ],
+      "mats": [
+        {
+          "n": "Zilveren Ring",
+          "q": 1
+        },
+        {
+          "n": "Diamant",
+          "q": 2
+        }
+      ]
+    },
+    {
+      "name": "Zilveren Ring - Robijn",
+      "qty": 1,
+      "type": "Jewelry",
+      "tags": [
+        "Zilveren Ring",
+        "Robijn"
+      ],
+      "mats": [
+        {
+          "n": "Zilveren Ring",
+          "q": 1
+        },
+        {
+          "n": "Robijn",
+          "q": 2
+        }
+      ]
+    },
+    {
+      "name": "Zilveren Ring - Smaragd",
+      "qty": 1,
+      "type": "Jewelry",
+      "tags": [
+        "Zilveren Ring",
+        "Smaragd"
+      ],
+      "mats": [
+        {
+          "n": "Zilveren Ring",
+          "q": 1
+        },
+        {
+          "n": "Smaragd",
+          "q": 2
+        }
+      ]
+    },
+    {
+      "name": "Zilveren Ring - Saffier",
+      "qty": 1,
+      "type": "Jewelry",
+      "tags": [
+        "Zilveren Ring",
+        "Saffier"
+      ],
+      "mats": [
+        {
+          "n": "Zilveren Ring",
+          "q": 1
+        },
+        {
+          "n": "Saffier",
+          "q": 2
+        }
+      ]
+    },
+    {
+      "name": "Zilveren Oorbellen - Diamant",
+      "qty": 1,
+      "type": "Jewelry",
+      "tags": [
+        "Zilveren Oorbellen",
+        "Diamant"
+      ],
+      "mats": [
+        {
+          "n": "Zilveren Oorbellen",
+          "q": 1
+        },
+        {
+          "n": "Diamant",
+          "q": 2
+        }
+      ]
+    },
+    {
+      "name": "Zilveren Oorbellen - Smaragd",
+      "qty": 1,
+      "type": "Jewelry",
+      "tags": [
+        "Zilveren Oorbellen",
+        "Smaragd"
+      ],
+      "mats": [
+        {
+          "n": "Zilveren Oorbellen",
+          "q": 1
+        },
+        {
+          "n": "Smaragd",
+          "q": 2
+        }
+      ]
+    },
+    {
+      "name": "Zilveren Oorbellen - Robijn",
+      "qty": 1,
+      "type": "Jewelry",
+      "tags": [
+        "Zilveren Oorbellen",
+        "Robijn"
+      ],
+      "mats": [
+        {
+          "n": "Zilveren Oorbellen",
+          "q": 1
+        },
+        {
+          "n": "Robijn",
+          "q": 2
+        }
+      ]
+    },
+    {
+      "name": "Zilveren Oorbellen - Saffier",
+      "qty": 1,
+      "type": "Jewelry",
+      "tags": [
+        "Zilveren Oorbellen",
+        "Saffier"
+      ],
+      "mats": [
+        {
+          "n": "Zilveren Oorbellen",
+          "q": 1
+        },
+        {
+          "n": "Saffier",
+          "q": 2
+        }
+      ]
+    },
+    {
+      "name": "Zilveren Ketting - Diamant",
+      "qty": 1,
+      "type": "Jewelry",
+      "tags": [
+        "Zilveren Ketting",
+        "Diamant"
+      ],
+      "mats": [
+        {
+          "n": "Zilveren Ketting",
+          "q": 1
+        },
+        {
+          "n": "Diamant",
+          "q": 2
+        }
+      ]
+    },
+    {
+      "name": "Zilveren Ketting - Smaragd",
+      "qty": 1,
+      "type": "Jewelry",
+      "tags": [
+        "Zilveren Ketting",
+        "Smaragd"
+      ],
+      "mats": [
+        {
+          "n": "Zilveren Ketting",
+          "q": 1
+        },
+        {
+          "n": "Smaragd",
+          "q": 2
+        }
+      ]
+    },
+    {
+      "name": "Zilveren Ketting - Robijn",
+      "qty": 1,
+      "type": "Jewelry",
+      "tags": [
+        "Zilveren Ketting",
+        "Robijn"
+      ],
+      "mats": [
+        {
+          "n": "Zilveren Ketting",
+          "q": 1
+        },
+        {
+          "n": "Robijn",
+          "q": 2
+        }
+      ]
+    },
+    {
+      "name": "Zilveren Ketting - Saffier",
+      "qty": 1,
+      "type": "Jewelry",
+      "tags": [
+        "Zilveren Ketting",
+        "Saffier"
+      ],
+      "mats": [
+        {
+          "n": "Zilveren Ketting",
+          "q": 1
+        },
+        {
+          "n": "Saffier",
+          "q": 2
+        }
       ]
     }
   ]
