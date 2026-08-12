@@ -1,0 +1,37 @@
+{
+  "id": "jewelry",
+  "label": "Jewelry",
+  "icon": "💍",
+  "items": [
+    {
+      "name": "Kroonkurk Ring",
+      "qty": 1,
+      "type": "Sieradenbankje",
+      "tags": ["Sieraad"],
+      "mats": [
+        { "n": "Kroonkurk", "q": 1 },
+        { "n": "Koperdraad", "q": 1 }
+      ]
+    },
+    {
+      "name": "Bottleglas Ketting",
+      "qty": 1,
+      "type": "Sieradenbankje",
+      "tags": ["Sieraad"],
+      "mats": [
+        { "n": "Gerecycled Glas", "q": 2 },
+        { "n": "Touw", "q": 1 }
+      ]
+    },
+    {
+      "name": "Blikjes Armband",
+      "qty": 1,
+      "type": "Sieradenbankje",
+      "tags": ["Sieraad"],
+      "mats": [
+        { "n": "Blikjes", "q": 3 },
+        { "n": "Touw", "q": 1 }
+      ]
+    }
+  ]
+}

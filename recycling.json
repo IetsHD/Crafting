@@ -1,0 +1,43 @@
+{
+  "id": "recycling",
+  "label": "Recycling",
+  "icon": "♻️",
+  "items": [
+    {
+      "name": "Gesmolten Plastic",
+      "qty": 1,
+      "type": "Recycle Bak",
+      "tags": ["Grondstof"],
+      "mats": [
+        { "n": "Plastic Fles", "q": 4 }
+      ]
+    },
+    {
+      "name": "Schroot",
+      "qty": 1,
+      "type": "Recycle Bak",
+      "tags": ["Grondstof"],
+      "mats": [
+        { "n": "Blikjes", "q": 5 }
+      ]
+    },
+    {
+      "name": "Papierpulp",
+      "qty": 1,
+      "type": "Recycle Bak",
+      "tags": ["Grondstof"],
+      "mats": [
+        { "n": "Nat Karton", "q": 3 }
+      ]
+    },
+    {
+      "name": "Gerecycled Glas",
+      "qty": 1,
+      "type": "Recycle Bak",
+      "tags": ["Grondstof"],
+      "mats": [
+        { "n": "Lege Fles", "q": 3 }
+      ]
+    }
+  ]
+}

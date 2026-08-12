@@ -1,0 +1,116 @@
+{
+  "id": "crafting",
+  "label": "Crafting",
+  "icon": "🛠️",
+  "items": [
+    {
+      "name": "Hobo Azijn",
+      "qty": 5,
+      "type": "Zwerver Tafel",
+      "tags": ["Drank"],
+      "mats": [
+        { "n": "Lege Fles", "q": 1 },
+        { "n": "Rotte Appel", "q": 3 }
+      ]
+    },
+    {
+      "name": "Hobo Azijn",
+      "qty": 5,
+      "type": "Zwerver Tafel",
+      "tags": ["Drank"],
+      "mats": [
+        { "n": "Lege Fles", "q": 1 },
+        { "n": "Rotte Perzik", "q": 3 }
+      ]
+    },
+    {
+      "name": "Hobo Azijn",
+      "qty": 5,
+      "type": "Zwerver Tafel",
+      "tags": ["Drank"],
+      "mats": [
+        { "n": "Lege Fles", "q": 1 },
+        { "n": "Rotte Peer", "q": 3 }
+      ]
+    },
+    {
+      "name": "Trash-Juice Moonshine",
+      "qty": 3,
+      "type": "Zwerver Tafel",
+      "tags": ["Drank", "Sterk"],
+      "mats": [
+        { "n": "Lege Wijnfles", "q": 1 },
+        { "n": "Hobo Azijn", "q": 1 },
+        { "n": "Beschimmeld Brood", "q": 4 },
+        { "n": "Rotte Appel", "q": 5 }
+      ]
+    },
+    {
+      "name": "Trash-Juice Moonshine",
+      "qty": 3,
+      "type": "Zwerver Tafel",
+      "tags": ["Drank", "Sterk"],
+      "mats": [
+        { "n": "Lege Wijnfles", "q": 1 },
+        { "n": "Hobo Azijn", "q": 1 },
+        { "n": "Rotte Perzik", "q": 4 },
+        { "n": "Rotte Peer", "q": 2 }
+      ]
+    },
+    {
+      "name": "Hobo-Balls (Licht)",
+      "qty": 20,
+      "type": "Zwerver Tafel",
+      "tags": ["Voedsel"],
+      "mats": [
+        { "n": "Rotte Appel", "q": 1 },
+        { "n": "Rotte Aardbeien", "q": 1 },
+        { "n": "Rotte Banaan", "q": 2 }
+      ]
+    },
+    {
+      "name": "Hobo-Balls (Licht)",
+      "qty": 20,
+      "type": "Zwerver Tafel",
+      "tags": ["Voedsel"],
+      "mats": [
+        { "n": "Oude Kaas", "q": 1 },
+        { "n": "Open Blik Mais", "q": 1 },
+        { "n": "Beschimmeld Brood", "q": 2 }
+      ]
+    },
+    {
+      "name": "Hobo-Balls (Zoet)",
+      "qty": 20,
+      "type": "Zwerver Tafel",
+      "tags": ["Voedsel"],
+      "mats": [
+        { "n": "Rotte Aardbeien", "q": 1 },
+        { "n": "Rotte Banaan", "q": 1 },
+        { "n": "Rotte Perzik", "q": 1 }
+      ]
+    },
+    {
+      "name": "Kartonnen Slaaphut",
+      "qty": 1,
+      "type": "Zwerver Tafel",
+      "tags": ["Bouw"],
+      "mats": [
+        { "n": "Nat Karton", "q": 8 },
+        { "n": "Touw", "q": 2 },
+        { "n": "Plastic Zeil", "q": 1 }
+      ]
+    },
+    {
+      "name": "Zwerverstok",
+      "qty": 1,
+      "type": "Zwerver Tafel",
+      "tags": ["Wapen"],
+      "mats": [
+        { "n": "Houten Tak", "q": 2 },
+        { "n": "Touw", "q": 1 },
+        { "n": "Roestige Spijker", "q": 1 }
+      ]
+    }
+  ]
+}

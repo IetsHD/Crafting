@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wasbeer Crafting Catalogus</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="gas" id="gas"></div>
+
+<div class="wrap">
+  <header class="top">
+    <p class="eyebrow">Zwerverskamp Databank</p>
+    <h1 class="title">Wasbeer Crafting Catalogus</h1>
+    <p class="subtitle">Alles wat je kunt brouwen, smelten, recyclen of ombouwen tot sieraad — rechtstreeks uit de vuilnisbak.</p>
+  </header>
+
+  <nav class="tabs" id="tabs" role="tablist" aria-label="Categorieën"></nav>
+
+  <section class="filters">
+    <div class="field" style="flex:2 1 220px;">
+      <label for="search">Zoeken</label>
+      <input type="text" id="search" placeholder="Zoek op naam...">
+    </div>
+    <div class="field">
+      <label for="typeFilter">Werkbank</label>
+      <select id="typeFilter"><option value="">Alle types</option></select>
+    </div>
+    <div class="field">
+      <label for="matFilter">Materiaal</label>
+      <select id="matFilter"><option value="">Alle materialen</option></select>
+    </div>
+    <div class="field">
+      <label for="tagFilter">Tag</label>
+      <select id="tagFilter"><option value="">Alle tags</option></select>
+    </div>
+    <div class="field">
+      <label for="sortSel">Sorteren</label>
+      <select id="sortSel">
+        <option value="name">Naam A–Z</option>
+        <option value="cat">Categorie</option>
+        <option value="qty">Opbrengst</option>
+      </select>
+    </div>
+    <div class="field small">
+      <label for="multiplier">Craft × N</label>
+      <input type="number" id="multiplier" min="1" value="1">
+    </div>
+    <button class="reset-btn" id="resetBtn">↺ Wis filters</button>
+  </section>
+
+  <div class="meta-row">
+    <h2 id="listTitle">Alle items</h2>
+    <span class="result-count" id="resultCount"></span>
+  </div>
+
+  <main class="grid" id="grid"></main>
+
+  <footer>Wasbeer Crafting Catalogus · gemaakt voor het kamp · draait volledig lokaal, geen server nodig</footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
