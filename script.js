@@ -149,7 +149,6 @@ function render(){
       <div class="mats">
         ${item.mats.map(m=>`<span class="mat-pill">${m.n}: <span>${m.q*mult}</span></span>`).join('')}
       </div>
-      <div class="tag-row">${item.tags.map(t=>`<span class="tag">${t}</span>`).join('')}</div>
     </article>
   `).join('');
 }
