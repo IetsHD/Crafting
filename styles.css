@@ -91,6 +91,7 @@ h1.title{
   padding:22px 14px 18px;
   text-align:center;
   cursor:pointer;
+  color:var(--paper);
   transition:border-color .18s ease, transform .18s ease, box-shadow .18s ease;
   font-family:var(--font-body);
 }
