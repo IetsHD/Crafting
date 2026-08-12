@@ -203,7 +203,7 @@ input:focus, select:focus, input:focus-visible, select:focus-visible{
   font-family:var(--font-mono); font-size:10px; letter-spacing:.1em; text-transform:uppercase;
   color:var(--moss); margin-bottom:8px;
 }
-.mats{ display:flex; flex-wrap:wrap; gap:6px; margin-top:auto; }
+.mats{ display:flex; flex-direction:column; align-items:flex-start; gap:6px; margin-top:auto; }
 .mat-pill{
   font-family:var(--font-mono); font-size:12px; background:var(--bg-2);
   border:1px solid var(--line); border-radius:7px; padding:5px 9px; color:var(--paper);
