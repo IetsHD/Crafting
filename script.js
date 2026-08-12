@@ -139,7 +139,7 @@ function render(){
   grid.innerHTML = list.map(item => `
     <article class="card">
       <div class="card-head">
-        <h3>${(item.qty*mult)}x ${item.name}</h3>
+        <h3>${item.name}</h3>
         <span class="qty-badge">${item.qty*mult}×</span>
       </div>
       <div class="meta-line">Categorie: <b class="${catClass(item.category)}">${catLabel(item.category)}</b></div>
