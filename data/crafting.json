@@ -1184,7 +1184,7 @@
     },
     {
       "name": "Aluminium",
-      "qty": 1,
+      "qty": 5,
       "type": "Werkbank",
       "tags": [
         "Hammer",
@@ -1203,7 +1203,7 @@
     },
     {
       "name": "Plastic",
-      "qty": 1,
+      "qty": 5,
       "type": "Werkbank",
       "tags": [
         "Hammer",
@@ -1222,7 +1222,7 @@
     },
     {
       "name": "Plastic",
-      "qty": 1,
+      "qty": 5,
       "type": "Werkbank",
       "tags": [
         "Hammer",
@@ -1241,7 +1241,7 @@
     },
     {
       "name": "Plastic",
-      "qty": 1,
+      "qty": 5,
       "type": "Werkbank",
       "tags": [
         "Hammer",
@@ -1260,7 +1260,7 @@
     },
     {
       "name": "Glasplaat",
-      "qty": 1,
+      "qty": 5,
       "type": "Werkbank",
       "tags": [
         "Hammer",
@@ -1279,7 +1279,7 @@
     },
     {
       "name": "Rubber",
-      "qty": 1,
+      "qty": 7,
       "type": "Werkbank",
       "tags": [
         "Hammer",
@@ -1298,7 +1298,7 @@
     },
     {
       "name": "Rubber",
-      "qty": 1,
+      "qty": 3,
       "type": "Werkbank",
       "tags": [
         "Hammer",
@@ -1317,7 +1317,7 @@
     },
     {
       "name": "Elektronische schroot",
-      "qty": 1,
+      "qty": 5,
       "type": "Werkbank",
       "tags": [
         "Wrench",
@@ -1336,7 +1336,7 @@
     },
     {
       "name": "Elektronische schroot",
-      "qty": 1,
+      "qty": 5,
       "type": "Werkbank",
       "tags": [
         "Wrench",
@@ -1355,7 +1355,7 @@
     },
     {
       "name": "Stof",
-      "qty": 1,
+      "qty": 7,
       "type": "Werkbank",
       "tags": [
         "Hammer",
@@ -1379,7 +1379,7 @@
     },
     {
       "name": "Leer",
-      "qty": 1,
+      "qty": 5,
       "type": "Werkbank",
       "tags": [
         "Hammer",
@@ -1403,7 +1403,7 @@
     },
     {
       "name": "Metaalschroot",
-      "qty": 1,
+      "qty": 5,
       "type": "Werkbank",
       "tags": [
         "Hammer",
@@ -1422,7 +1422,7 @@
     },
     {
       "name": "Metaalschroot",
-      "qty": 1,
+      "qty": 7,
       "type": "Werkbank",
       "tags": [
         "Hammer",
@@ -1446,7 +1446,7 @@
     },
     {
       "name": "Metaalschroot",
-      "qty": 1,
+      "qty": 5,
       "type": "Werkbank",
       "tags": [
         "Wrench",
@@ -1541,7 +1541,7 @@
     },
     {
       "name": "Houten planken",
-      "qty": 1,
+      "qty": 2,
       "type": "Werkbank",
       "tags": [
         "Hammer",
@@ -1560,7 +1560,7 @@
     },
     {
       "name": "Houten planken",
-      "qty": 1,
+      "qty": 3,
       "type": "Werkbank",
       "tags": [
         "Hammer",
@@ -1579,7 +1579,7 @@
     },
     {
       "name": "Houten planken",
-      "qty": 1,
+      "qty": 5,
       "type": "Werkbank",
       "tags": [
         "Hammer",
@@ -1598,7 +1598,7 @@
     },
     {
       "name": "Papier",
-      "qty": 1,
+      "qty": 5,
       "type": "Werkbank",
       "tags": [
         "Krant"
@@ -1612,7 +1612,7 @@
     },
     {
       "name": "Papier",
-      "qty": 1,
+      "qty": 5,
       "type": "Werkbank",
       "tags": [
         "Reclame"
@@ -1626,7 +1626,7 @@
     },
     {
       "name": "Papier",
-      "qty": 1,
+      "qty": 5,
       "type": "Werkbank",
       "tags": [
         "Brief"
@@ -1660,6 +1660,25 @@
         "Plastic"
       ],
       "mats": [
+        {
+          "n": "Plastic",
+          "q": 2
+        }
+      ]
+    },
+    {
+      "name": "Speciale Inkt",
+      "qty": 2,
+      "type": "Werkbank",
+      "tags": [
+        "Krant",
+        "Plastic"
+      ],
+      "mats": [
+        {
+          "n": "Krant",
+          "q": 1
+        },
         {
           "n": "Plastic",
           "q": 2
